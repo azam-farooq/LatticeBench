@@ -75,28 +75,45 @@
   }
  },
  "trained model": {
-  "accuracy": 0.8364,
-  "lo": 0.784,
-  "hi": 0.8858,
+  "accuracy": 0.8086,
+  "lo": 0.7623,
+  "hi": 0.8519,
   "by_question": {
    "NODES": 1.0,
    "STRUTS": 1.0,
    "COORD": 1.0,
    "DENSITY": 1.0,
    "NETWORKS": 0.8519,
-   "SYMMETRY": 0.5926,
+   "SYMMETRY": 0.3333,
    "MAXWELL": 1.0,
    "MECHANISMS": 0.5185,
-   "RIGID": 0.963,
+   "RIGID": 0.9259,
    "EXPONENT": 0.8889,
-   "STIFFEST": 0.6296,
+   "STIFFEST": 0.5926,
    "REMOVAL": 0.5926
   },
   "by_level": {
    "1": 1.0,
-   "2": 0.8148,
-   "3": 0.8272,
-   "4": 0.7037
+   "2": 0.7284,
+   "3": 0.8148,
+   "4": 0.6914
+  },
+  "training": {
+   "lattices": 6845,
+   "left_out": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L13",
+    "L15"
+   ],
+   "pool": 6856
   }
  }
 }

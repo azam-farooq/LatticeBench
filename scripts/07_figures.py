@@ -260,7 +260,7 @@ def fig5():
         ax.scatter(h.exact[~sure], h.value[~sure], marker=mk, s=21, facecolor="white", edgecolor=c, linewidth=1.1, zorder=3)
         ax.scatter(h.exact[sure], h.value[sure], marker=mk, s=24, facecolor=c, edgecolor=c, linewidth=1.1, zorder=4)
         ax.scatter([], [], marker=mk, s=24, facecolor=c, edgecolor=c, linewidth=1.1, label=name)
-    ax.scatter([], [], marker="o", s=21, facecolor="white", edgecolor=GREY, linewidth=1.1, label="confidence below 50 %")
+    ax.scatter([], [], marker="o", s=21, facecolor="white", edgecolor=GREY, linewidth=1.1, label="confidence below 50%")
     if coded:
         h = M[M.condition == "code"]
         ax.scatter(h.exact, h.value, marker="+", s=40, color=INK, linewidth=0.8, zorder=5, label="with own program")

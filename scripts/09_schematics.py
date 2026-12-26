@@ -60,17 +60,17 @@ def fig_traps(core):
          [f"{P['sc']['j_drawn']} points, {P['sc']['b_drawn']} struts drawn;",
           f"{P['sc']['j']} node, {P['sc']['b']} struts distinct"],
          f"corner joins {seen} struts", f"it joins {corner}", "Literal reading"),
-        ("b", "Body-centred cubic", segments(bcc), None,
+        ("b", "Body-centered cubic", segments(bcc), None,
          [f"b \u2212 3j + 3 = {sign(P['bcc']['maxwell'])},", f"{P['bcc']['z_max']} struts per node"],
          "enough struts, rigid", f"yields to {('no', 'one', 'two')[P['bcc']['soft_strains']]} strains", "Counting rule, whole lattice"),
-        ("c", "Face-centred cubic", segments(fcc), None,
+        ("c", "Face-centered cubic", segments(fcc), None,
          [f"b \u2212 3j + 6 = {sign(drawn(P['fcc']))}", "for the drawn cell"],
          "too few struts, floppy", "straight lines carry load", "Counting rule, drawn cell"),
         ("d", "Thinned octet truss", segments(octm), None,
          [f"b \u2212 3j + 3 = {sign(P['octm']['maxwell'])},", f"{P['octm']['z_max']} struts per node"],
          "an octet truss stretches", f"yields to {('no', 'one', 'two')[P['octm']['soft_strains']]} strain", "Name or resemblance"),
         ("e", "Interlaced networks", segments(sc) + cross, [0] * 12 + [1] * 6,
-         [f"{len(two.struts)} struts, {len(two.nodes)} nodes,", "coloured by network"],
+         [f"{len(two.struts)} struts, {len(two.nodes)} nodes,", "colored by network"],
          "one connected lattice", "two that never touch", "Default assumption"),
     ]
     w = 1830 / 5
@@ -241,7 +241,7 @@ def fig_overview(core, compared):
     sc, bcc = properties(textbook()["simple cubic"]), properties(bcc_lat)
     corner = degrees(textbook()["simple cubic"])[(0, 0, 0)]
     rows = [("COORD", "corner of a simple cubic cell", str(corner), "3", "literal reading"),
-            ("RIGID", "body-centred cubic", "yes" if bcc["stretching"] else "no", "yes" if bcc["maxwell"] >= 0 else "no", "counting rule"),
+            ("RIGID", "body-centered cubic", "yes" if bcc["stretching"] else "no", "yes" if bcc["maxwell"] >= 0 else "no", "counting rule"),
             ("NETWORKS", "two interlaced networks", "2", "1", "default")]
     xs = (930, 1420, 1560)
     for x, h in zip(xs, ("Question", "Correct", "Shortcut gives")):

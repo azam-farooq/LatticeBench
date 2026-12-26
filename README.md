@@ -54,6 +54,12 @@ python scripts/12_tables.py         # Write LaTeX tables to paper/tables/
 
 Compare [summary.json](data/results/summary.json) with the committed version. The [data guide](DATA_GUIDE.md) describes the columns in the result tables.
 
+Ten of the 27 core lattices also occur in the pool of random lattices. The trained baseline therefore leaves out these ten and one more lattice with the same descriptor and is trained on 6,845 of the 6,856. An optional script finds the overlap again and fits the baseline 60 times to show how much it matters. It takes about 15 minutes on two processor cores.
+
+```bash
+python scripts/16_baseline_sensitivity.py
+```
+
 ### Rebuild the questions
 
 Run these steps **in a separate copy**. They overwrite the questions and answer keys. The scripts use fixed seeds, but package versions can affect the selected lattices and numerical results.
@@ -103,7 +109,7 @@ After either collection method, rerun scripts 05, 06, 07, and 12. For comparison
 
 ## Citation and reuse
 
-Please cite Farooq I Azam, Muhammad Mohsin Yousufi, and Abdullah Jamil, *LatticeBench: Do language models reason about architected lattices or recite counting rules?*
+Please cite Farooq I Azam, Muhammad Mohsin Yousufi, and Abdullah Jamil, *LatticeBench: Do language models reason about architected lattices or recite counting rules?* The file [CITATION.cff](CITATION.cff) holds the entry for the code and the data.
 
 The [MIT licence](LICENSE) covers the code. The [data licence](LICENSE-DATA.md) covers the data, figures, prompts, and paper materials under CC BY 4.0.
 

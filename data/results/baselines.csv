@@ -22,7 +22,7 @@ trained model,L01,textbook,NETWORKS,1,1,1
 literal reader,L01,textbook,SYMMETRY,48,48,1
 textbook rules,L01,textbook,SYMMETRY,48,48,1
 best constant,L01,textbook,SYMMETRY,48,48,1
-trained model,L01,textbook,SYMMETRY,48,48,1
+trained model,L01,textbook,SYMMETRY,12,48,0
 literal reader,L01,textbook,MAXWELL,-9,3,0
 textbook rules,L01,textbook,MAXWELL,3,3,1
 best constant,L01,textbook,MAXWELL,3,3,1
@@ -130,7 +130,7 @@ trained model,L03,textbook,MECHANISMS,3,3,1
 literal reader,L03,textbook,RIGID,no,yes,0
 textbook rules,L03,textbook,RIGID,no,yes,0
 best constant,L03,textbook,RIGID,no,yes,0
-trained model,L03,textbook,RIGID,yes,yes,1
+trained model,L03,textbook,RIGID,no,yes,0
 literal reader,L03,textbook,EXPONENT,2,1,0
 textbook rules,L03,textbook,EXPONENT,2,1,0
 best constant,L03,textbook,EXPONENT,1,1,1
@@ -166,7 +166,7 @@ trained model,L04,textbook,NETWORKS,1,1,1
 literal reader,L04,textbook,SYMMETRY,48,48,1
 textbook rules,L04,textbook,SYMMETRY,48,48,1
 best constant,L04,textbook,SYMMETRY,48,48,1
-trained model,L04,textbook,SYMMETRY,48,48,1
+trained model,L04,textbook,SYMMETRY,12,48,0
 literal reader,L04,textbook,MAXWELL,-3,15,0
 textbook rules,L04,textbook,MAXWELL,15,15,1
 best constant,L04,textbook,MAXWELL,3,15,0
@@ -214,7 +214,7 @@ trained model,L05,textbook,NETWORKS,1,1,1
 literal reader,L05,textbook,SYMMETRY,48,48,1
 textbook rules,L05,textbook,SYMMETRY,48,48,1
 best constant,L05,textbook,SYMMETRY,48,48,1
-trained model,L05,textbook,SYMMETRY,48,48,1
+trained model,L05,textbook,SYMMETRY,12,48,0
 literal reader,L05,textbook,MAXWELL,-33,-9,0
 textbook rules,L05,textbook,MAXWELL,-9,-9,1
 best constant,L05,textbook,MAXWELL,3,-9,0
@@ -222,7 +222,7 @@ trained model,L05,textbook,MAXWELL,-9,-9,1
 literal reader,L05,textbook,MECHANISMS,33,10,0
 textbook rules,L05,textbook,MECHANISMS,9,10,0
 best constant,L05,textbook,MECHANISMS,0,10,0
-trained model,L05,textbook,MECHANISMS,10,10,1
+trained model,L05,textbook,MECHANISMS,9,10,0
 literal reader,L05,textbook,RIGID,no,no,1
 textbook rules,L05,textbook,RIGID,no,no,1
 best constant,L05,textbook,RIGID,no,no,1
@@ -238,7 +238,7 @@ trained model,L05,textbook,STIFFEST,2,4,0
 literal reader,L05,textbook,REMOVAL,A,A,1
 textbook rules,L05,textbook,REMOVAL,A,A,1
 best constant,L05,textbook,REMOVAL,B,A,0
-trained model,L05,textbook,REMOVAL,A,A,1
+trained model,L05,textbook,REMOVAL,B,A,0
 literal reader,L06,textbook,NODES,14,8,0
 textbook rules,L06,textbook,NODES,8,8,1
 best constant,L06,textbook,NODES,12,8,0
@@ -262,7 +262,7 @@ trained model,L06,textbook,NETWORKS,1,1,1
 literal reader,L06,textbook,SYMMETRY,24,48,0
 textbook rules,L06,textbook,SYMMETRY,48,48,1
 best constant,L06,textbook,SYMMETRY,48,48,1
-trained model,L06,textbook,SYMMETRY,48,48,1
+trained model,L06,textbook,SYMMETRY,12,48,0
 literal reader,L06,textbook,MAXWELL,-23,-5,0
 textbook rules,L06,textbook,MAXWELL,-5,-5,1
 best constant,L06,textbook,MAXWELL,3,-5,0
@@ -382,7 +382,7 @@ trained model,L08,impostor,STIFFEST,0,0,1
 literal reader,L08,impostor,REMOVAL,C,D,0
 textbook rules,L08,impostor,REMOVAL,C,D,0
 best constant,L08,impostor,REMOVAL,B,D,0
-trained model,L08,impostor,REMOVAL,D,D,1
+trained model,L08,impostor,REMOVAL,C,D,0
 literal reader,L09,impostor,NODES,12,3,0
 textbook rules,L09,impostor,NODES,3,3,1
 best constant,L09,impostor,NODES,12,3,0
@@ -406,7 +406,7 @@ trained model,L09,impostor,NETWORKS,1,1,1
 literal reader,L09,impostor,SYMMETRY,16,16,1
 textbook rules,L09,impostor,SYMMETRY,48,16,0
 best constant,L09,impostor,SYMMETRY,48,16,0
-trained model,L09,impostor,SYMMETRY,16,16,1
+trained model,L09,impostor,SYMMETRY,4,16,0
 literal reader,L09,impostor,MAXWELL,-17,2,0
 textbook rules,L09,impostor,MAXWELL,2,2,1
 best constant,L09,impostor,MAXWELL,3,2,0
@@ -430,7 +430,7 @@ trained model,L09,impostor,STIFFEST,0,0,1
 literal reader,L09,impostor,REMOVAL,B,C,0
 textbook rules,L09,impostor,REMOVAL,B,C,0
 best constant,L09,impostor,REMOVAL,B,C,0
-trained model,L09,impostor,REMOVAL,C,C,1
+trained model,L09,impostor,REMOVAL,D,C,0
 literal reader,L10,impostor,NODES,14,4,0
 textbook rules,L10,impostor,NODES,4,4,1
 best constant,L10,impostor,NODES,12,4,0
@@ -574,7 +574,7 @@ trained model,L12,impostor,STIFFEST,4,4,1
 literal reader,L12,impostor,REMOVAL,A,C,0
 textbook rules,L12,impostor,REMOVAL,A,C,0
 best constant,L12,impostor,REMOVAL,B,C,0
-trained model,L12,impostor,REMOVAL,B,C,0
+trained model,L12,impostor,REMOVAL,A,C,0
 literal reader,L13,random 16,NODES,18,6,0
 textbook rules,L13,random 16,NODES,6,6,1
 best constant,L13,random 16,NODES,12,6,0
@@ -598,7 +598,7 @@ trained model,L13,random 16,NETWORKS,1,1,1
 literal reader,L13,random 16,SYMMETRY,6,12,0
 textbook rules,L13,random 16,SYMMETRY,48,12,0
 best constant,L13,random 16,SYMMETRY,48,12,0
-trained model,L13,random 16,SYMMETRY,12,12,1
+trained model,L13,random 16,SYMMETRY,6,12,0
 literal reader,L13,random 16,MAXWELL,-21,3,0
 textbook rules,L13,random 16,MAXWELL,3,3,1
 best constant,L13,random 16,MAXWELL,3,3,1
@@ -718,7 +718,7 @@ trained model,L15,random 16,STIFFEST,0,0,1
 literal reader,L15,random 16,REMOVAL,B,C,0
 textbook rules,L15,random 16,REMOVAL,B,C,0
 best constant,L15,random 16,REMOVAL,B,C,0
-trained model,L15,random 16,REMOVAL,C,C,1
+trained model,L15,random 16,REMOVAL,D,C,0
 literal reader,L16,random 16,NODES,24,12,0
 textbook rules,L16,random 16,NODES,12,12,1
 best constant,L16,random 16,NODES,12,12,1
@@ -814,7 +814,7 @@ trained model,L17,random 16,STIFFEST,4,0,0
 literal reader,L17,random 16,REMOVAL,A,B,0
 textbook rules,L17,random 16,REMOVAL,A,B,0
 best constant,L17,random 16,REMOVAL,B,B,1
-trained model,L17,random 16,REMOVAL,A,B,0
+trained model,L17,random 16,REMOVAL,B,B,1
 literal reader,L18,random 32,NODES,26,10,0
 textbook rules,L18,random 32,NODES,10,10,1
 best constant,L18,random 32,NODES,12,10,0
@@ -858,7 +858,7 @@ trained model,L18,random 32,EXPONENT,1,1,1
 literal reader,L18,random 32,STIFFEST,0,0,1
 textbook rules,L18,random 32,STIFFEST,0,0,1
 best constant,L18,random 32,STIFFEST,0,0,1
-trained model,L18,random 32,STIFFEST,0,0,1
+trained model,L18,random 32,STIFFEST,2,0,0
 literal reader,L18,random 32,REMOVAL,A,C,0
 textbook rules,L18,random 32,REMOVAL,A,C,0
 best constant,L18,random 32,REMOVAL,B,C,0
@@ -910,7 +910,7 @@ trained model,L19,random 32,STIFFEST,1,0,0
 literal reader,L19,random 32,REMOVAL,A,A,1
 textbook rules,L19,random 32,REMOVAL,A,A,1
 best constant,L19,random 32,REMOVAL,B,A,0
-trained model,L19,random 32,REMOVAL,B,A,0
+trained model,L19,random 32,REMOVAL,A,A,1
 literal reader,L20,random 32,NODES,17,9,0
 textbook rules,L20,random 32,NODES,9,9,1
 best constant,L20,random 32,NODES,12,9,0
@@ -958,7 +958,7 @@ trained model,L20,random 32,STIFFEST,0,0,1
 literal reader,L20,random 32,REMOVAL,B,D,0
 textbook rules,L20,random 32,REMOVAL,B,D,0
 best constant,L20,random 32,REMOVAL,B,D,0
-trained model,L20,random 32,REMOVAL,C,D,0
+trained model,L20,random 32,REMOVAL,D,D,1
 literal reader,L21,random 32,NODES,27,12,0
 textbook rules,L21,random 32,NODES,12,12,1
 best constant,L21,random 32,NODES,12,12,1
@@ -982,7 +982,7 @@ trained model,L21,random 32,NETWORKS,1,2,0
 literal reader,L21,random 32,SYMMETRY,6,12,0
 textbook rules,L21,random 32,SYMMETRY,48,12,0
 best constant,L21,random 32,SYMMETRY,48,12,0
-trained model,L21,random 32,SYMMETRY,12,12,1
+trained model,L21,random 32,SYMMETRY,6,12,0
 literal reader,L21,random 32,MAXWELL,-42,-3,0
 textbook rules,L21,random 32,MAXWELL,-3,-3,1
 best constant,L21,random 32,MAXWELL,3,-3,0
@@ -990,7 +990,7 @@ trained model,L21,random 32,MAXWELL,-3,-3,1
 literal reader,L21,random 32,MECHANISMS,42,9,0
 textbook rules,L21,random 32,MECHANISMS,3,9,0
 best constant,L21,random 32,MECHANISMS,0,9,0
-trained model,L21,random 32,MECHANISMS,4,9,0
+trained model,L21,random 32,MECHANISMS,5,9,0
 literal reader,L21,random 32,RIGID,no,no,1
 textbook rules,L21,random 32,RIGID,no,no,1
 best constant,L21,random 32,RIGID,no,no,1
@@ -1038,7 +1038,7 @@ trained model,L22,random 32,MAXWELL,-9,-9,1
 literal reader,L22,random 32,MECHANISMS,40,13,0
 textbook rules,L22,random 32,MECHANISMS,9,13,0
 best constant,L22,random 32,MECHANISMS,0,13,0
-trained model,L22,random 32,MECHANISMS,12,13,0
+trained model,L22,random 32,MECHANISMS,13,13,1
 literal reader,L22,random 32,RIGID,no,no,1
 textbook rules,L22,random 32,RIGID,no,no,1
 best constant,L22,random 32,RIGID,no,no,1
@@ -1086,7 +1086,7 @@ trained model,L23,random 64,MAXWELL,16,16,1
 literal reader,L23,random 64,MECHANISMS,10,0,0
 textbook rules,L23,random 64,MECHANISMS,0,0,1
 best constant,L23,random 64,MECHANISMS,0,0,1
-trained model,L23,random 64,MECHANISMS,2,0,0
+trained model,L23,random 64,MECHANISMS,1,0,0
 literal reader,L23,random 64,RIGID,no,yes,0
 textbook rules,L23,random 64,RIGID,no,yes,0
 best constant,L23,random 64,RIGID,no,yes,0
@@ -1102,7 +1102,7 @@ trained model,L23,random 64,STIFFEST,3,0,0
 literal reader,L23,random 64,REMOVAL,A,A,1
 textbook rules,L23,random 64,REMOVAL,A,A,1
 best constant,L23,random 64,REMOVAL,B,A,0
-trained model,L23,random 64,REMOVAL,B,A,0
+trained model,L23,random 64,REMOVAL,A,A,1
 literal reader,L24,random 64,NODES,30,16,0
 textbook rules,L24,random 64,NODES,16,16,1
 best constant,L24,random 64,NODES,12,16,0

@@ -443,6 +443,25 @@ def between_models(d, out):
     t.to_csv(RES / "between_models.csv", index=False)
 
 
+def files(d, out):
+    """Several lattices were answered in one request.  Leave out each file of the main result in turn."""
+    L = d[(d.condition == "closed") & (d.module == "lattices") & (d.kind == "restated")]
+    rows = []
+    for m, g in L.groupby("model"):
+        for f in sorted(g.file.unique()):
+            keep, gone = g[g.file != f], g[g.file == f]
+            rows.append(dict(model=m, left_out=f, lattices_left=keep.key.nunique(), answers=len(keep), right=int(keep.correct.sum()),
+                             accuracy=r4(keep.correct.mean()), accuracy_of_the_file=r4(gone.correct.mean())))
+    t = pd.DataFrame(rows)
+    t.to_csv(RES / "file_sensitivity.csv", index=False)
+    whole = L.groupby("model").correct.mean()
+    order = [tuple(g.sort_values("accuracy").model) for _, g in t.groupby("left_out")]
+    out["files"] = dict(
+        by_model={m: dict(all=r4(whole[m]), lowest=r4(g.accuracy.min()), highest=r4(g.accuracy.max()),
+                          largest_change=r4((g.accuracy - whole[m]).abs().max())) for m, g in t.groupby("model")},
+        same_order_every_time=bool(len(set(order)) == 1 and order[0] == tuple(whole.sort_values().index)))
+
+
 def selective(d, out):
     """Keep only answers with a stated confidence of at least 90 %."""
     L = d[(d.condition == "closed") & (d.module != "solids") & d.confidence.notna()]
@@ -471,7 +490,7 @@ def main():
     d = load()
     out = dict(models=sorted(d.model.unique()), graded_answers=len(d))
     for step in (accuracy_tables, size_effect, invariance, naming, shortcuts, background_check, coherence, confidence, numbers_tier, code_effect, dependence, misled,
-                 between_models, selective):
+                 between_models, files, selective):
         step(d, out)
     (RES / "summary.json").write_text(json.dumps(out, indent=1, default=float))
     print(json.dumps({k: out[k] for k in ("models", "graded_answers", "main", "solids", "size", "orbits", "calibration",

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the version of LatticeBench used in your analysis."
+type: dataset
+title: "LatticeBench: Code and data for evaluating language models on architected lattices"
+authors:
+  - family-names: Azam
+    given-names: Farooq I
+    affiliation: University College London
+  - family-names: Yousufi
+    given-names: Muhammad Mohsin
+    affiliation: NED University of Engineering and Technology
+  - family-names: Jamil
+    given-names: Abdullah
+    affiliation: National University of Sciences and Technology
+repository-code: "https://github.com/farooqazam-ucl/LatticeBench"
+keywords:
+  - architected materials
+  - periodic lattices
+  - rigidity
+  - Maxwell count
+  - elastic homogenization
+  - large language models
+# When you publish a release, remove the signs "# " below and fill in the real values.
+# version: "1.0.0"
+# date-released: "YYYY-MM-DD"
+# doi: "10.5281/zenodo.NUMBER"

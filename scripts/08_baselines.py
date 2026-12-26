@@ -7,6 +7,10 @@
     best constant     the most frequent correct answer of every question
     trained model     correct counts, then gradient-boosted trees trained on the random pool
 
+Ten lattices of the core set also occur in the random pool, some of them rotated, reflected or
+shifted.  Every pool lattice whose descriptor equals that of a core lattice is therefore left out
+before the training.  Script 16 shows how much this matters.
+
 Usage:  python scripts/08_baselines.py          (about half a minute)
 Output: data/results/baselines.csv, data/results/baselines_summary.json
 """
@@ -22,6 +26,7 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from latticebench.exact import invariants                                                 # noqa: E402
 from latticebench.frame import frame_stiffness, radius_for                               # noqa: E402
 from latticebench.lattice import Lattice, canon, degrees                                 # noqa: E402
 from latticebench.questions import LEVEL, QUESTIONS, grade, share_class, stiffest, young  # noqa: E402
@@ -69,21 +74,23 @@ def along(n, l, through, axis):
             float((w * (np.abs(c) < 1e-6)).sum()), float((w * through * c ** 4).sum())]
 
 
-def main():
+def like_core(core, pool):
+    """The pool lattices that have the descriptor of a core lattice: {index in the pool: key of the core lattice}.
+
+    The descriptor does not change when a lattice is rotated, reflected or shifted, so no core lattice can stay
+    among the training lattices.  Two different lattices can share a descriptor; then one lattice too many is left out."""
+    seen = {invariants(Lattice.make(c["struts"], N=c["N"])): c["key"] for c in core}
+    return {i: seen[v] for i, v in enumerate(invariants(r["lat"]) for r in pool) if v in seen}
+
+
+def train(pool, feats, seed=SEED):
+    """One model per question, from the pool lattices and the numbers that general() gives for them."""
     from sklearn.ensemble import HistGradientBoostingClassifier as Clf
     from sklearn.ensemble import HistGradientBoostingRegressor as Reg
-    bench = ROOT / "data" / "benchmark"
-    core = json.loads((bench / "lattices.json").read_text())
-    key = {}
-    for row in csv.DictReader(open(bench / "answer_key.csv")):
-        key[(row["item"], row["question"])] = (value(row["truth"]), json.loads(row["shortcuts"]))
-    pool = load_pool(ROOT / "data" / "pool.jsonl")
-
-    feats = [general(r["lat"]) for r in pool]
     X = np.array([list(f[0].values()) for f in feats])
     eye = np.eye(3)
     fit = {}
-    opt = dict(max_iter=300, learning_rate=0.06, random_state=SEED)
+    opt = dict(max_iter=300, learning_rate=0.06, random_state=seed)
     fit["RIGID"] = Clf(**opt).fit(X, [r["stretching"] for r in pool])
     fit["MECHANISMS"] = Reg(**opt).fit(X, [r["mechanisms"] for r in pool])
     Xs = np.array([list(f[0].values()) + sorted(sum((along(*f[1:], eye[k])[:2] for k in range(3)), [])) for f in feats])
@@ -94,7 +101,7 @@ def main():
     dirs = [(1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1)]
     XD = np.array([list(f[0].values()) + along(*f[1:], d) for f in feats for d in dirs])
     fit["MODULUS"] = Reg(**opt).fit(XD, [np.log(max(e, 1e-9)) for r in pool for e in r["E1pct"]])
-    rng = np.random.default_rng(SEED)
+    rng = np.random.default_rng(seed)
     XR, yR = [], []
     for k in rng.choice(len(pool), 3000, replace=False):
         lat, f, axis = pool[k]["lat"], feats[k], int(rng.integers(3))
@@ -104,6 +111,44 @@ def main():
         XR.append(removal_features(lat, f, s, axis))
         yR.append(share_class(ratio))
     fit["REMOVAL"] = Clf(**opt).fit(np.array(XR), yR)
+    return fit
+
+
+def predict(fit, c):
+    """The answers of the trained models to the seven questions that need more than the counts."""
+    lat = Lattice(c["N"], tuple(sorted((tuple(p), tuple(d)) for p, d in c["struts"])))
+    f, axis, eye = general(lat), "xyz".index(c["load_axis"]), np.eye(3)
+    x = list(f[0].values())
+    xs = x + sorted(sum((along(*f[1:], eye[k])[:2] for k in range(3)), []))
+    s0, s1 = c["marked_strut"]
+    s = canon(s0, [s1[k] - s0[k] for k in range(3)], lat.N)
+    return dict(
+        RIGID="yes" if fit["RIGID"].predict([x])[0] else "no",
+        MECHANISMS=max(0, int(round(fit["MECHANISMS"].predict([x])[0]))),
+        SYMMETRY=int(fit["SYMMETRY"].predict([xs])[0]), NETWORKS=int(fit["NETWORKS"].predict([xs])[0]),
+        EXPONENT=int(fit["EXPONENT"].predict([x + along(*f[1:], eye[axis])])[0]),
+        STIFFEST=stiffest(np.exp(fit["MODULUS"].predict([x + along(*f[1:], d) for d in c["directions"]]))),
+        REMOVAL=str(fit["REMOVAL"].predict([removal_features(lat, f, s, axis)])[0]))
+
+
+def load_key(bench):
+    key = {}
+    for row in csv.DictReader(open(bench / "answer_key.csv")):
+        key[(row["item"], row["question"])] = (value(row["truth"]), json.loads(row["shortcuts"]))
+    return key
+
+
+def main():
+    bench = ROOT / "data" / "benchmark"
+    core = json.loads((bench / "lattices.json").read_text())
+    key = load_key(bench)
+    pool = load_pool(ROOT / "data" / "pool.jsonl")
+    out_of = like_core(core, pool)
+    total = len(pool)
+    print("left out of the training because a core lattice has the same descriptor:", " ".join(sorted(out_of.values())))
+    pool = [r for i, r in enumerate(pool) if i not in out_of]
+    print(f"training on {len(pool)} of {total} lattices")
+    fit = train(pool, [general(r["lat"]) for r in pool])
 
     rows = []
     commonest = {q: Counter(str(key[(f"{c['key']}-restated", q)][0]) for c in core).most_common(1)[0][0] for q in QUESTIONS}
@@ -116,19 +161,7 @@ def main():
     letter = printed.most_common(1)[0][0]
     for c in core:
         item = f"{c['key']}-restated"
-        lat = Lattice(c["N"], tuple(sorted((tuple(p), tuple(d)) for p, d in c["struts"])))
-        f, axis = general(lat), "xyz".index(c["load_axis"])
-        x, xs = list(f[0].values()), None
-        xs = x + sorted(sum((along(*f[1:], eye[k])[:2] for k in range(3)), []))
-        s0, s1 = c["marked_strut"]
-        s = canon(s0, [s1[k] - s0[k] for k in range(3)], lat.N)
-        learned = dict(
-            RIGID="yes" if fit["RIGID"].predict([x])[0] else "no",
-            MECHANISMS=max(0, int(round(fit["MECHANISMS"].predict([x])[0]))),
-            SYMMETRY=int(fit["SYMMETRY"].predict([xs])[0]), NETWORKS=int(fit["NETWORKS"].predict([xs])[0]),
-            EXPONENT=int(fit["EXPONENT"].predict([x + along(*f[1:], eye[axis])])[0]),
-            STIFFEST=stiffest(np.exp(fit["MODULUS"].predict([x + along(*f[1:], d) for d in c["directions"]]))),
-            REMOVAL=str(fit["REMOVAL"].predict([removal_features(lat, f, s, axis)])[0]))
+        learned = predict(fit, c)
         for q in QUESTIONS:
             truth, cut = key[(item, q)]
             counts = q in ("NODES", "STRUTS", "COORD", "DENSITY", "MAXWELL")
@@ -153,6 +186,7 @@ def main():
         res[name] = dict(accuracy=round(a, 4), lo=round(lo, 4), hi=round(hi, 4),
                          by_question={q: round(float(np.mean([r["correct"] for r in g if r["question"] == q])), 4) for q in QUESTIONS},
                          by_level={v: round(float(np.mean([r["correct"] for r in g if LEVEL[r["question"]] == v])), 4) for v in (1, 2, 3, 4)})
+    res["trained model"]["training"] = dict(lattices=len(pool), left_out=sorted(out_of.values()), pool=total)
     (out / "baselines_summary.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))
 

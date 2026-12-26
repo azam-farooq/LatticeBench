@@ -92,7 +92,10 @@ the program itself. To run such a program again, copy it into an empty folder, p
 `data/numbers/prompts/code/F_numbers_1.md` under the name `numbers.md`, and type `python solve.py`.
 `run_log.csv` lists all runs with the tokens, the number of tool calls and the
 seconds that the service reported. Empty fields mean that the service reported nothing. `saved_utc` is the time
-at which an answer of GPT-6.3 was stored.
+at which an answer of GPT-6.3 was stored. `answer_saved_after_s` is given for the three runs of Sonnet on the
+numerical tier, for which the service reported no time: the seconds between the moment at which the question file
+was put in place and the moment at which the answer file was written, from the time stamps of the two files. It is
+an upper limit for the time that the model needed.
 
 A reply has one line per lattice: `ans` holds the answers in the order of the questions, `conf` the
 probability in percent that the model gives to each answer.
@@ -105,7 +108,10 @@ probability in percent that the model gives to each answer.
 | `runs.csv` | one question file and model | `asked`, `answered_at_once`, `answered`: numbers of lattices |
 | `accuracy_by_question.csv`, `accuracy_by_group.csv`, `accuracy_numbers.csv`, `accuracy_solids.csv` | a mean over lattices | `level1` to `level4`: accuracy per level; in `accuracy_numbers.csv` the condition `shortcut` is the calculation with ball joints |
 | `between_models.csv` | a paired comparison of two models or baselines | `difference`: second minus first; `p_holm`: after the correction of Holm |
-| `baselines.csv`, `baselines_summary.json` | one answer of a baseline | |
+| `baselines.csv`, `baselines_summary.json` | one answer of a baseline | in the summary, `training` gives the number of lattices on which the trained model was trained and the core lattices whose twins in the pool were left out |
+| `core_in_pool.csv` | one lattice of the pool that has the descriptor of a core lattice | `same_lattice`: 1 if a cube operation and a shift map one onto the other; `same_record`: 1 if they are stored in exactly the same way; `operation`, `shift`: how the core lattice is mapped onto the pool lattice |
+| `baseline_sensitivity.csv` | one fit of the trained model | `training`: `all`, `without core` (used in the paper) or `without eleven` (eleven other lattices left out at random); `right`: right answers of 324; `right_in_pool`: of the 120 on the ten core lattices that occur in the pool; `right_others`: of the 204 on the others; then the right answers per question (of 27) |
+| `file_sensitivity.csv` | the main result without one of the five question files | `left_out`: the file; `accuracy`: accuracy on the remaining lattices; `accuracy_of_the_file`: accuracy on the file itself |
 | `numbers.csv` | one answer to a numerical question | `value`: answer; `exact`: correct value; `ratio`: answer divided by correct value |
 | `procedures.csv` | the weight of one procedure | `weight`: share of the answers that the procedure explains |
 | `procedures_background.csv` | the same weight if the assumed chance level is halved or doubled | `factor`: 0.5 or 2 |

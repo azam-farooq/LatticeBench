@@ -6,6 +6,7 @@ import csv
 import json
 import pathlib
 import sys
+from decimal import ROUND_HALF_UP, Decimal
 
 import numpy as np
 import pandas as pd
@@ -23,6 +24,7 @@ OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "paper" / "tabl
 NAME = {"claude-haiku-5-5-medium": "Haiku 5.5", "claude-sonnet-5-6-medium": "Sonnet 5.6", "claude-opus-5-6-medium": "Opus 5.6",
         "gpt-6-3-medium": "GPT-6.3"}
 Q = lambda s: f"\\q{{{s}}}"
+US = lambda s: s.replace("centred", "centered")                                 # the paper uses American spelling
 pc = lambda v: "--" if v is None or v != v else f"{100 * v:.1f}"
 minus = lambda v: f"${v}$" if isinstance(v, (int, np.integer)) else str(v)
 
@@ -81,7 +83,7 @@ def main_table(d, s):
     right, n = sum(v[0] for v in truss.values()), sum(v[1] for v in truss.values())
     rows.append(["Analysis with ball joints", "--", "--", "--", "--", "--", "--", "--", f"{100 * right / n:.1f}"])
     write("main", "@{}lrlrrrrrr@{}", ["& \\multicolumn{7}{c}{Core set} & Numbers \\\\ \\cmidrule(lr){2-8}\\cmidrule(l){9-9}",
-                   "& All & 95\\,\\% interval & Level 1 & Level 2 & Level 3 & Level 4 & All twelve & All \\\\"], rows)
+                   "& All & 95\\% interval & Level 1 & Level 2 & Level 3 & Level 4 & All twelve & All \\\\"], rows)
 
 
 def accuracy(d):
@@ -111,7 +113,7 @@ def lattices():
         last = c["group"]
         name = c["name"] or (c["looks_like"] + ", altered" if c["looks_like"] else c["group"])
         z = f"{p['z_min']}" if p["z_min"] == p["z_max"] else f"{p['z_min']}--{p['z_max']}"
-        rows.append([c["key"], name, p["j"], p["b"], z, minus(p["maxwell"]), p["mechanisms"], p["selfstress"], p["soft_strains"],
+        rows.append([c["key"], US(name), p["j"], p["b"], z, minus(p["maxwell"]), p["mechanisms"], p["selfstress"], p["soft_strains"],
                      t["RIGID"], "".join(str(p["exponent"][a]) for a in "xyz"), p["networks"], p["symmetry"],
                      f"{100 * c['removal_ratio']:.1f}"])
     write("lattices", "@{}llrrlrrrrlcrrr@{}", ["Key & Lattice & $j$ & $b$ & $Z$ & $b-3j+3$ & $m$ & $s$ & $k$ & rigid & $n_{x,y,z}$ & $n_{\\mathrm{net}}$ & sym. & left (\\%) \\\\"], rows)
@@ -159,7 +161,7 @@ def invariance():
                              f"{h.p:.3f}" if h.p >= 0.001 else "$<0.001$", f"{h.p_holm:.3f}" if h.p_holm >= 0.001 else "$<0.001$",
                              pc(h.same_answer)])
         rows.append("\\addlinespace")
-    write("invariance", "@{}llrrrrlrrr@{}", ["Model & Change & Lattices & before & after & difference & 95\\,\\% interval & $p$ & $p$ (Holm) & same \\\\"],
+    write("invariance", "@{}llrrrrlrrr@{}", ["Model & Change & Lattices & before & after & difference & 95\\% interval & $p$ & $p$ (Holm) & same \\\\"],
           rows[:-1])
 
 
@@ -221,6 +223,20 @@ def procedures():
     write("procedures", "@{}ll" + "r" * len(ms) + "@{}", ["Question & Procedure & " + " & ".join(label(m) for m in ms) + " \\\\"], rows[:-1])
 
 
+def trained():
+    """Right answers of the trained model for three sets of training data (script 16)."""
+    t = pd.read_csv(RES / "baseline_sensitivity.csv")
+    nice = {"all": "whole pool", "without core": "without the 11 lattices (main text)",
+            "without eleven": "without 11 random lattices (control)"}
+    mean = lambda v: (Decimal(int(v.sum())) / len(v)).quantize(Decimal("0.1"), ROUND_HALF_UP)       # 270.45 gives 270.5
+    rows = []
+    for k, name in nice.items():
+        h = t[t.training == k]
+        rows.append([name, f"{int(h.lattices.iloc[0]):,}"] + [f"{mean(h[c])} ({h[c].min()}--{h[c].max()})" for c in
+                                                              ("right", "right_in_pool", "right_others")])
+    write("trained", "@{}lrrrr@{}", ["Training data & Lattices & All (324) & In the pool (120) & Others (204) \\\\"], rows)
+
+
 def runs():
     r = pd.read_csv(ROOT / "data" / "responses" / "run_log.csv", keep_default_na=False)
     g = pd.read_csv(RES / "runs.csv")
@@ -239,13 +255,13 @@ def runs():
                          h.tool_uses or "--", f"{float(h.seconds):.0f}" if h.seconds else "--", acc])
         rows.append("\\addlinespace")
     write("runs", "@{}lllrrrr@{}", ["Model & Question file & Condition & Tokens & Tool calls & Time (s) & Right (\\%) \\\\"], rows[:-1],
-          "\\textbf{All runs of the evaluation} (23 and 24~December 2026).\\label{tab:runs}")
+          "\\textbf{All runs of the evaluation} (December 2026).\\label{tab:runs}")
 
 
 def pilot():
     t = pd.read_csv(RES / "pilot.csv")
     nm = {"claude-haiku-5-5": "Haiku 5.5", "claude-sonnet-5-6": "Sonnet 5.6", "claude-opus-5-6": "Opus 5.6"}
-    rows = [[nm[m], *(f"{int(h.right.iloc[0])}/72 ({pc(h.accuracy.iloc[0])}\\,\\%)" for h in
+    rows = [[nm[m], *(f"{int(h.right.iloc[0])}/72 ({pc(h.accuracy.iloc[0])}\\%)" for h in
                       (t[(t.model == m) & (t.effort == e)] for e in ("low", "medium")))] for m in nm]
     write("pilot", "@{}lrr@{}", ["Model & Low effort & Medium effort \\\\"], rows)
 
@@ -263,6 +279,7 @@ def main():
     cells()
     solids(d)
     procedures()
+    trained()
     runs()
     pilot()
     print("tables in", OUT, sorted(p.name for p in OUT.glob("*.tex")))

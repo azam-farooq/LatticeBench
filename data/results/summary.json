@@ -3942,6 +3942,35 @@
    ]
   }
  },
+ "files": {
+  "by_model": {
+   "claude-haiku-5-5-medium": {
+    "all": 0.6049,
+    "lowest": 0.5682,
+    "highest": 0.623,
+    "largest_change": 0.0367
+   },
+   "claude-opus-5-6-medium": {
+    "all": 0.9753,
+    "lowest": 0.9697,
+    "highest": 0.9841,
+    "largest_change": 0.0088
+   },
+   "claude-sonnet-5-6-medium": {
+    "all": 0.9599,
+    "lowest": 0.9508,
+    "highest": 0.9683,
+    "largest_change": 0.0091
+   },
+   "gpt-6-3-medium": {
+    "all": 0.8272,
+    "lowest": 0.8135,
+    "highest": 0.8447,
+    "largest_change": 0.0175
+   }
+  },
+  "same_order_every_time": true
+ },
  "selective": {
   "claude-haiku-5-5-medium": {
    "answers": 636,
