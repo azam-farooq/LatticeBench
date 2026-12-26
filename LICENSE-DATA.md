@@ -1,6 +1,6 @@
 # Licence for the data and figures
 
-Copyright (c) 2026 [NAMES OF THE AUTHORS - please fill in]
+Copyright (c) 2026 Farooq I Azam, Muhammad Mohsin Yousufi, and Abdullah Jamil
 
 The files in the folders `data`, `figures`, `paper` and `prompts` are offered under the licence
 Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and change them for any
