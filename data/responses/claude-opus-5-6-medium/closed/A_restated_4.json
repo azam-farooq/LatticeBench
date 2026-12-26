@@ -1,0 +1,9 @@
+{
+ "provider": "Anthropic (agent with only a read and a write tool)",
+ "model": "claude-opus-5-6",
+ "effort": "medium",
+ "seconds": 321.1,
+ "tokens_reported": 54767,
+ "tool_calls": 2,
+ "date": "2026-12-23"
+}

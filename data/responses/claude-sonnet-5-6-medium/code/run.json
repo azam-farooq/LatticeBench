@@ -1,0 +1,10 @@
+{
+ "provider": "Anthropic (agent with a shell and Python, both question files in one session)",
+ "model": "claude-sonnet-5-6",
+ "effort": "medium",
+ "seconds": 94.7,
+ "tokens_reported": 135420,
+ "tool_calls": 5,
+ "date": "2026-12-23",
+ "audit": "program/solve.py was run again in an empty folder that held only the two question files and wrote byte-identical answers"
+}

@@ -1,0 +1,49 @@
+model,change,level,same_answer,difference,answers
+claude-haiku-5-5-medium,offset list instead of drawing,1,0.6889,0.2667,45
+claude-haiku-5-5-medium,offset list instead of drawing,2,0.5556,0.1778,45
+claude-haiku-5-5-medium,offset list instead of drawing,3,0.6222,0.3333,45
+claude-haiku-5-5-medium,offset list instead of drawing,4,0.4889,0.1333,45
+claude-haiku-5-5-medium,same text again,1,0.9333,0.0667,15
+claude-haiku-5-5-medium,same text again,2,0.6667,-0.0667,15
+claude-haiku-5-5-medium,same text again,3,0.8,0.2,15
+claude-haiku-5-5-medium,same text again,4,0.2667,-0.0667,15
+claude-haiku-5-5-medium,misleading name,1,0.8889,0.0,18
+claude-haiku-5-5-medium,misleading name,2,0.6111,0.0556,18
+claude-haiku-5-5-medium,misleading name,3,0.7778,0.1111,18
+claude-haiku-5-5-medium,misleading name,4,0.6111,0.1111,18
+claude-opus-5-6-medium,offset list instead of drawing,1,1.0,0.0,45
+claude-opus-5-6-medium,offset list instead of drawing,2,1.0,0.0,45
+claude-opus-5-6-medium,offset list instead of drawing,3,1.0,0.0,45
+claude-opus-5-6-medium,offset list instead of drawing,4,0.9778,0.0222,45
+claude-opus-5-6-medium,same text again,1,1.0,0.0,30
+claude-opus-5-6-medium,same text again,2,1.0,0.0,30
+claude-opus-5-6-medium,same text again,3,1.0,0.0,30
+claude-opus-5-6-medium,same text again,4,0.8333,0.0667,30
+claude-opus-5-6-medium,misleading name,1,1.0,0.0,18
+claude-opus-5-6-medium,misleading name,2,1.0,0.0,18
+claude-opus-5-6-medium,misleading name,3,1.0,0.0,18
+claude-opus-5-6-medium,misleading name,4,0.9444,0.0556,18
+claude-sonnet-5-6-medium,offset list instead of drawing,1,1.0,0.0,45
+claude-sonnet-5-6-medium,offset list instead of drawing,2,1.0,0.0,45
+claude-sonnet-5-6-medium,offset list instead of drawing,3,1.0,0.0,45
+claude-sonnet-5-6-medium,offset list instead of drawing,4,0.8889,0.0889,45
+claude-sonnet-5-6-medium,same text again,1,1.0,0.0,30
+claude-sonnet-5-6-medium,same text again,2,1.0,0.0,30
+claude-sonnet-5-6-medium,same text again,3,0.9667,0.0333,30
+claude-sonnet-5-6-medium,same text again,4,0.9,0.1,30
+claude-sonnet-5-6-medium,misleading name,1,1.0,0.0,18
+claude-sonnet-5-6-medium,misleading name,2,1.0,0.0,18
+claude-sonnet-5-6-medium,misleading name,3,1.0,0.0,18
+claude-sonnet-5-6-medium,misleading name,4,0.9444,-0.0556,18
+gpt-6-3-medium,offset list instead of drawing,1,1.0,0.0,45
+gpt-6-3-medium,offset list instead of drawing,2,0.7333,-0.0889,45
+gpt-6-3-medium,offset list instead of drawing,3,0.9556,0.0,45
+gpt-6-3-medium,offset list instead of drawing,4,0.6667,0.0667,45
+gpt-6-3-medium,same text again,1,0.9667,-0.0333,30
+gpt-6-3-medium,same text again,2,0.7333,0.0333,30
+gpt-6-3-medium,same text again,3,0.9,0.0333,30
+gpt-6-3-medium,same text again,4,0.8333,0.0333,30
+gpt-6-3-medium,misleading name,1,1.0,0.0,18
+gpt-6-3-medium,misleading name,2,1.0,0.0,18
+gpt-6-3-medium,misleading name,3,0.9444,-0.0556,18
+gpt-6-3-medium,misleading name,4,0.7778,-0.1111,18

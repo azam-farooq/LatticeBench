@@ -1,0 +1,9 @@
+model,kind,answers,name_would_be_wrong,followed_name,right_there
+claude-haiku-5-5-medium,restated,71,48,3,33
+claude-haiku-5-5-medium,named,71,48,4,36
+claude-opus-5-6-medium,restated,71,48,0,47
+claude-opus-5-6-medium,named,71,48,0,48
+claude-sonnet-5-6-medium,restated,71,48,0,47
+claude-sonnet-5-6-medium,named,71,48,0,46
+gpt-6-3-medium,restated,71,48,1,40
+gpt-6-3-medium,named,71,48,4,37

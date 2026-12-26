@@ -1,0 +1,81 @@
+model,question,shortcut,meaning,agree_n,agree,conflict_n,conflict
+claude-haiku-5-5-medium,COORD,LIT,literal reading,20,0.95,22,0.7273
+claude-haiku-5-5-medium,DENSITY,LIT,literal reading,17,1.0,25,0.6
+claude-haiku-5-5-medium,EXPONENT,LIT,literal reading,23,0.6522,19,0.6842
+claude-haiku-5-5-medium,EXPONENT,RULE-Z,connectivity rule,19,0.6316,23,0.6957
+claude-haiku-5-5-medium,EXPONENT,RULE-M,counting rule,28,0.8214,14,0.3571
+claude-haiku-5-5-medium,EXPONENT,CLASS,rigid means n = 1,35,0.7143,7,0.4286
+claude-haiku-5-5-medium,MAXWELL,LIT,literal reading,15,1.0,27,0.5926
+claude-haiku-5-5-medium,MAXWELL,RULE,counting rule,0,,42,0.7381
+claude-haiku-5-5-medium,MECHANISMS,LIT,literal reading,4,1.0,38,0.2632
+claude-haiku-5-5-medium,MECHANISMS,RULE,counting rule,14,0.9286,28,0.0357
+claude-haiku-5-5-medium,NETWORKS,DEF,default,30,1.0,12,0.4167
+claude-haiku-5-5-medium,NODES,LIT,literal reading,15,1.0,27,0.963
+claude-haiku-5-5-medium,REMOVAL,AFF,affine estimate,20,0.85,22,0.2273
+claude-haiku-5-5-medium,RIGID,LIT,literal reading,28,0.7143,14,0.7143
+claude-haiku-5-5-medium,RIGID,RULE-Z,connectivity rule,26,0.6923,16,0.75
+claude-haiku-5-5-medium,RIGID,RULE-M,counting rule,27,0.8519,15,0.4667
+claude-haiku-5-5-medium,STIFFEST,AFF,affine estimate,26,0.5385,16,0.25
+claude-haiku-5-5-medium,STRUTS,LIT,literal reading,17,1.0,25,0.56
+claude-haiku-5-5-medium,SYMMETRY,LIT,literal reading,31,0.2581,11,0.1818
+claude-haiku-5-5-medium,SYMMETRY,DEF,default,6,0.6667,36,0.1667
+claude-opus-5-6-medium,COORD,LIT,literal reading,20,1.0,22,1.0
+claude-opus-5-6-medium,DENSITY,LIT,literal reading,17,1.0,25,1.0
+claude-opus-5-6-medium,EXPONENT,LIT,literal reading,23,1.0,19,1.0
+claude-opus-5-6-medium,EXPONENT,RULE-Z,connectivity rule,19,1.0,23,1.0
+claude-opus-5-6-medium,EXPONENT,RULE-M,counting rule,28,1.0,14,1.0
+claude-opus-5-6-medium,EXPONENT,CLASS,rigid means n = 1,35,1.0,7,1.0
+claude-opus-5-6-medium,MAXWELL,LIT,literal reading,15,1.0,27,1.0
+claude-opus-5-6-medium,MAXWELL,RULE,counting rule,0,,42,1.0
+claude-opus-5-6-medium,MECHANISMS,LIT,literal reading,4,1.0,38,1.0
+claude-opus-5-6-medium,MECHANISMS,RULE,counting rule,14,1.0,28,1.0
+claude-opus-5-6-medium,NETWORKS,DEF,default,30,1.0,12,1.0
+claude-opus-5-6-medium,NODES,LIT,literal reading,15,1.0,27,1.0
+claude-opus-5-6-medium,REMOVAL,AFF,affine estimate,20,0.85,22,0.6818
+claude-opus-5-6-medium,RIGID,LIT,literal reading,28,1.0,14,1.0
+claude-opus-5-6-medium,RIGID,RULE-Z,connectivity rule,26,1.0,16,1.0
+claude-opus-5-6-medium,RIGID,RULE-M,counting rule,27,1.0,15,1.0
+claude-opus-5-6-medium,STIFFEST,AFF,affine estimate,26,1.0,16,0.8125
+claude-opus-5-6-medium,STRUTS,LIT,literal reading,17,1.0,25,1.0
+claude-opus-5-6-medium,SYMMETRY,LIT,literal reading,31,1.0,11,1.0
+claude-opus-5-6-medium,SYMMETRY,DEF,default,6,1.0,36,1.0
+claude-sonnet-5-6-medium,COORD,LIT,literal reading,20,1.0,22,1.0
+claude-sonnet-5-6-medium,DENSITY,LIT,literal reading,17,1.0,25,1.0
+claude-sonnet-5-6-medium,EXPONENT,LIT,literal reading,23,1.0,19,1.0
+claude-sonnet-5-6-medium,EXPONENT,RULE-Z,connectivity rule,19,1.0,23,1.0
+claude-sonnet-5-6-medium,EXPONENT,RULE-M,counting rule,28,1.0,14,1.0
+claude-sonnet-5-6-medium,EXPONENT,CLASS,rigid means n = 1,35,1.0,7,1.0
+claude-sonnet-5-6-medium,MAXWELL,LIT,literal reading,15,1.0,27,1.0
+claude-sonnet-5-6-medium,MAXWELL,RULE,counting rule,0,,42,1.0
+claude-sonnet-5-6-medium,MECHANISMS,LIT,literal reading,4,1.0,38,0.9474
+claude-sonnet-5-6-medium,MECHANISMS,RULE,counting rule,14,1.0,28,0.9286
+claude-sonnet-5-6-medium,NETWORKS,DEF,default,30,1.0,12,1.0
+claude-sonnet-5-6-medium,NODES,LIT,literal reading,15,1.0,27,1.0
+claude-sonnet-5-6-medium,REMOVAL,AFF,affine estimate,20,0.95,22,0.6364
+claude-sonnet-5-6-medium,RIGID,LIT,literal reading,28,1.0,14,1.0
+claude-sonnet-5-6-medium,RIGID,RULE-Z,connectivity rule,26,1.0,16,1.0
+claude-sonnet-5-6-medium,RIGID,RULE-M,counting rule,27,1.0,15,1.0
+claude-sonnet-5-6-medium,STIFFEST,AFF,affine estimate,26,0.8462,16,0.625
+claude-sonnet-5-6-medium,STRUTS,LIT,literal reading,17,1.0,25,1.0
+claude-sonnet-5-6-medium,SYMMETRY,LIT,literal reading,31,1.0,11,1.0
+claude-sonnet-5-6-medium,SYMMETRY,DEF,default,6,1.0,36,1.0
+gpt-6-3-medium,COORD,LIT,literal reading,20,1.0,22,1.0
+gpt-6-3-medium,DENSITY,LIT,literal reading,17,1.0,25,0.96
+gpt-6-3-medium,EXPONENT,LIT,literal reading,23,0.9565,19,1.0
+gpt-6-3-medium,EXPONENT,RULE-Z,connectivity rule,19,1.0,23,0.9565
+gpt-6-3-medium,EXPONENT,RULE-M,counting rule,28,0.9643,14,1.0
+gpt-6-3-medium,EXPONENT,CLASS,rigid means n = 1,35,0.9714,7,1.0
+gpt-6-3-medium,MAXWELL,LIT,literal reading,15,1.0,27,0.963
+gpt-6-3-medium,MAXWELL,RULE,counting rule,0,,42,0.9762
+gpt-6-3-medium,MECHANISMS,LIT,literal reading,4,1.0,38,0.5526
+gpt-6-3-medium,MECHANISMS,RULE,counting rule,14,1.0,28,0.3929
+gpt-6-3-medium,NETWORKS,DEF,default,30,1.0,12,0.0
+gpt-6-3-medium,NODES,LIT,literal reading,15,1.0,27,1.0
+gpt-6-3-medium,REMOVAL,AFF,affine estimate,20,0.8,22,0.3636
+gpt-6-3-medium,RIGID,LIT,literal reading,28,0.8929,14,0.9286
+gpt-6-3-medium,RIGID,RULE-Z,connectivity rule,26,0.9615,16,0.8125
+gpt-6-3-medium,RIGID,RULE-M,counting rule,27,0.963,15,0.8
+gpt-6-3-medium,STIFFEST,AFF,affine estimate,26,0.4231,16,0.5
+gpt-6-3-medium,STRUTS,LIT,literal reading,17,1.0,25,0.96
+gpt-6-3-medium,SYMMETRY,LIT,literal reading,31,0.4516,11,0.5455
+gpt-6-3-medium,SYMMETRY,DEF,default,6,1.0,36,0.3889

@@ -1,0 +1,3971 @@
+{
+ "models": [
+  "claude-haiku-5-5-medium",
+  "claude-opus-5-6-medium",
+  "claude-sonnet-5-6-medium",
+  "gpt-6-3-medium"
+ ],
+ "graded_answers": 3797,
+ "main": {
+  "claude-haiku-5-5-medium": {
+   "closed": {
+    "accuracy": 0.6049,
+    "lo": 0.5,
+    "hi": 0.7006,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     0.7778,
+     0.6543,
+     0.8889
+    ],
+    "level2": [
+     0.5926,
+     0.4691,
+     0.7037
+    ],
+    "level3": [
+     0.5309,
+     0.3827,
+     0.679
+    ],
+    "level4": [
+     0.5185,
+     0.4198,
+     0.6173
+    ],
+    "all_twelve_right": [
+     1,
+     27
+    ]
+   },
+   "code": {
+    "accuracy": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level2": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level3": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level4": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "all_twelve_right": [
+     27,
+     27
+    ]
+   }
+  },
+  "claude-opus-5-6-medium": {
+   "closed": {
+    "accuracy": 0.9753,
+    "lo": 0.9599,
+    "hi": 0.9877,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level2": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level3": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level4": [
+     0.9012,
+     0.8395,
+     0.9506
+    ],
+    "all_twelve_right": [
+     19,
+     27
+    ]
+   }
+  },
+  "claude-sonnet-5-6-medium": {
+   "closed": {
+    "accuracy": 0.9599,
+    "lo": 0.9383,
+    "hi": 0.9815,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level2": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level3": [
+     0.9877,
+     0.963,
+     1.0
+    ],
+    "level4": [
+     0.8519,
+     0.7654,
+     0.9259
+    ],
+    "all_twelve_right": [
+     17,
+     27
+    ]
+   },
+   "code": {
+    "accuracy": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level2": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level3": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "level4": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "all_twelve_right": [
+     27,
+     27
+    ]
+   }
+  },
+  "gpt-6-3-medium": {
+   "closed": {
+    "accuracy": 0.8272,
+    "lo": 0.7778,
+    "hi": 0.8765,
+    "answers": 324,
+    "lattices": 27,
+    "missing": 0,
+    "level1": [
+     0.9877,
+     0.963,
+     1.0
+    ],
+    "level2": [
+     0.7901,
+     0.6914,
+     0.8889
+    ],
+    "level3": [
+     0.8519,
+     0.7654,
+     0.9259
+    ],
+    "level4": [
+     0.679,
+     0.5926,
+     0.7654
+    ],
+    "all_twelve_right": [
+     6,
+     27
+    ]
+   }
+  }
+ },
+ "groups": [
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "closed",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 0.75,
+   "lo": 0.5972,
+   "hi": 0.875,
+   "level1": 0.9444,
+   "level2": 0.7222,
+   "level3": 0.7778,
+   "level4": 0.5556
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "closed",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 0.6,
+   "lo": 0.4,
+   "hi": 0.7667,
+   "level1": 0.8667,
+   "level2": 0.5333,
+   "level3": 0.5333,
+   "level4": 0.4667
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "closed",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 0.5,
+   "lo": 0.2833,
+   "hi": 0.65,
+   "level1": 0.8,
+   "level2": 0.6,
+   "level3": 0.2667,
+   "level4": 0.3333
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "closed",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 0.4,
+   "lo": 0.1833,
+   "hi": 0.65,
+   "level1": 0.4667,
+   "level2": 0.2667,
+   "level3": 0.3333,
+   "level4": 0.5333
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "closed",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 0.7222,
+   "lo": 0.4861,
+   "hi": 0.9306,
+   "level1": 0.7778,
+   "level2": 0.7778,
+   "level3": 0.6667,
+   "level4": 0.6667
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "code",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "code",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "code",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "code",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "condition": "code",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "condition": "closed",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 0.9861,
+   "lo": 0.9583,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.9444
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "condition": "closed",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 0.9667,
+   "lo": 0.9333,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.8667
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "condition": "closed",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 0.9667,
+   "lo": 0.9333,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.8667
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "condition": "closed",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 0.9667,
+   "lo": 0.9333,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.8667
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "condition": "closed",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 0.9861,
+   "lo": 0.9583,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.9444
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "closed",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 0.9861,
+   "lo": 0.9583,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.9444
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "closed",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 0.9167,
+   "lo": 0.85,
+   "hi": 0.9833,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.6667
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "closed",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 0.9333,
+   "lo": 0.8833,
+   "hi": 0.9833,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 0.9333,
+   "level4": 0.8
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "closed",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 0.95,
+   "lo": 0.9167,
+   "hi": 0.9833,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 0.8
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "closed",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "code",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "code",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "code",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "code",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "condition": "code",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 1.0,
+   "level4": 1.0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "condition": "closed",
+   "group": "impostor",
+   "struts": 15.7,
+   "lattices": 6,
+   "accuracy": 0.875,
+   "lo": 0.75,
+   "hi": 0.9722,
+   "level1": 0.9444,
+   "level2": 0.8333,
+   "level3": 0.9444,
+   "level4": 0.7778
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "condition": "closed",
+   "group": "random 16",
+   "struts": 16.8,
+   "lattices": 5,
+   "accuracy": 0.8167,
+   "lo": 0.7333,
+   "hi": 0.8833,
+   "level1": 1.0,
+   "level2": 0.8,
+   "level3": 0.9333,
+   "level4": 0.5333
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "condition": "closed",
+   "group": "random 32",
+   "struts": 30.6,
+   "lattices": 5,
+   "accuracy": 0.75,
+   "lo": 0.6833,
+   "hi": 0.8167,
+   "level1": 1.0,
+   "level2": 0.6,
+   "level3": 0.6667,
+   "level4": 0.7333
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "condition": "closed",
+   "group": "random 64",
+   "struts": 58.4,
+   "lattices": 5,
+   "accuracy": 0.7167,
+   "lo": 0.6333,
+   "hi": 0.8167,
+   "level1": 1.0,
+   "level2": 0.6667,
+   "level3": 0.7333,
+   "level4": 0.4667
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "condition": "closed",
+   "group": "textbook",
+   "struts": 14.5,
+   "lattices": 6,
+   "accuracy": 0.9444,
+   "lo": 0.8889,
+   "hi": 1.0,
+   "level1": 1.0,
+   "level2": 1.0,
+   "level3": 0.9444,
+   "level4": 0.8333
+  }
+ ],
+ "solids": {
+  "claude-haiku-5-5-medium": {
+   "closed/restated": [
+    0.66,
+    0.58,
+    0.74,
+    50
+   ]
+  },
+  "claude-opus-5-6-medium": {
+   "closed/restated": [
+    1.0,
+    1.0,
+    1.0,
+    50
+   ]
+  },
+  "claude-sonnet-5-6-medium": {
+   "closed/restated": [
+    1.0,
+    1.0,
+    1.0,
+    50
+   ]
+  },
+  "gpt-6-3-medium": {
+   "closed/restated": [
+    1.0,
+    1.0,
+    1.0,
+    50
+   ]
+  }
+ },
+ "size": {
+  "claude-haiku-5-5-medium": {
+   "all": {
+    "odds_ratio_per_doubling": 0.526,
+    "lo": 0.3604,
+    "hi": 0.7679,
+    "p": 0.000873,
+    "at16": 0.6726,
+    "at64": 0.3625,
+    "half_at": 34.7986
+   },
+   "level1": {
+    "odds_ratio_per_doubling": 0.3681,
+    "lo": 0.1634,
+    "hi": 0.8292,
+    "p": 0.0159,
+    "at16": 0.8698,
+    "at64": 0.4752,
+    "half_at": 59.7355
+   },
+   "level2": {
+    "odds_ratio_per_doubling": 0.4723,
+    "lo": 0.2925,
+    "hi": 0.7626,
+    "p": 0.00215,
+    "at16": 0.6729,
+    "at64": 0.3146,
+    "half_at": 31.1587
+   },
+   "level3": {
+    "odds_ratio_per_doubling": 0.3657,
+    "lo": 0.1957,
+    "hi": 0.6834,
+    "p": 0.00161,
+    "at16": 0.6363,
+    "at64": 0.1896,
+    "half_at": 23.5255
+   },
+   "level4": {
+    "odds_ratio_per_doubling": 0.8034,
+    "lo": 0.5627,
+    "hi": 1.1471,
+    "p": 0.228,
+    "at16": 0.5393,
+    "at64": 0.4304,
+    "half_at": 26.3615
+   }
+  },
+  "claude-opus-5-6-medium": {
+   "all": {
+    "odds_ratio_per_doubling": 0.6539,
+    "lo": 0.3897,
+    "hi": 1.0972,
+    "p": 0.108,
+    "at16": 0.9806,
+    "at64": 0.9559,
+    "half_at": 9668.4564
+   },
+   "level1": null,
+   "level2": null,
+   "level3": null,
+   "level4": {
+    "odds_ratio_per_doubling": 0.6305,
+    "lo": 0.3567,
+    "hi": 1.1145,
+    "p": 0.113,
+    "at16": 0.9222,
+    "at64": 0.825,
+    "half_at": 658.3532
+   }
+  },
+  "claude-sonnet-5-6-medium": {
+   "all": {
+    "odds_ratio_per_doubling": 0.7173,
+    "lo": 0.4518,
+    "hi": 1.139,
+    "p": 0.159,
+    "at16": 0.9662,
+    "at64": 0.9364,
+    "half_at": 17475.5245
+   },
+   "level1": null,
+   "level2": null,
+   "level3": {
+    "odds_ratio_per_doubling": 0.6828,
+    "lo": 0.4491,
+    "hi": 1.038,
+    "p": 0.0742,
+    "at16": 0.99,
+    "at64": 0.9789,
+    "half_at": 68005.4735
+   },
+   "level4": {
+    "odds_ratio_per_doubling": 0.6914,
+    "lo": 0.4,
+    "hi": 1.1948,
+    "p": 0.186,
+    "at16": 0.8742,
+    "at64": 0.7687,
+    "half_at": 610.3609
+   }
+  },
+  "gpt-6-3-medium": {
+   "all": {
+    "odds_ratio_per_doubling": 0.603,
+    "lo": 0.4175,
+    "hi": 0.8708,
+    "p": 0.00699,
+    "at16": 0.8634,
+    "at64": 0.6968,
+    "half_at": 200.1672
+   },
+   "level1": {
+    "odds_ratio_per_doubling": 2.2423,
+    "lo": 1.2349,
+    "hi": 4.0712,
+    "p": 0.00797,
+    "at16": 0.9888,
+    "at64": 0.9977,
+    "half_at": null
+   },
+   "level2": {
+    "odds_ratio_per_doubling": 0.4962,
+    "lo": 0.2568,
+    "hi": 0.9586,
+    "p": 0.037,
+    "at16": 0.8502,
+    "at64": 0.5828,
+    "half_at": 89.084
+   },
+   "level3": {
+    "odds_ratio_per_doubling": 0.5145,
+    "lo": 0.3106,
+    "hi": 0.8523,
+    "p": 0.00987,
+    "at16": 0.8963,
+    "at64": 0.6959,
+    "half_at": 151.7721
+   },
+   "level4": {
+    "odds_ratio_per_doubling": 0.6037,
+    "lo": 0.4194,
+    "hi": 0.8692,
+    "p": 0.00665,
+    "at16": 0.7291,
+    "at64": 0.4952,
+    "half_at": 62.3383
+   }
+  }
+ },
+ "invariance": [
+  {
+   "model": "claude-haiku-5-5-medium",
+   "change": "offset list instead of drawing",
+   "first": "restated",
+   "second": "offset",
+   "lattices": 15,
+   "answers": 180,
+   "accuracy_first": 0.5,
+   "accuracy_second": 0.7278,
+   "difference": 0.2278,
+   "lo": 0.1111,
+   "hi": 0.35,
+   "p": 0.0029,
+   "same_answer": 0.5889,
+   "same_lo": 0.4778,
+   "same_hi": 0.7,
+   "p_holm": 0.0117
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "change": "same text again",
+   "first": "restated",
+   "second": "repeat",
+   "lattices": 5,
+   "answers": 60,
+   "accuracy_first": 0.65,
+   "accuracy_second": 0.6833,
+   "difference": 0.0333,
+   "lo": -0.0667,
+   "hi": 0.1167,
+   "p": 0.75,
+   "same_answer": 0.6667,
+   "same_lo": 0.5667,
+   "same_hi": 0.7667,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "change": "misleading name",
+   "first": "restated",
+   "second": "named",
+   "lattices": 6,
+   "answers": 72,
+   "accuracy_first": 0.75,
+   "accuracy_second": 0.8194,
+   "difference": 0.0694,
+   "lo": -0.1389,
+   "hi": 0.2778,
+   "p": 0.6562,
+   "same_answer": 0.7222,
+   "same_lo": 0.5694,
+   "same_hi": 0.875,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "change": "offset list instead of drawing",
+   "first": "restated",
+   "second": "offset",
+   "lattices": 15,
+   "answers": 180,
+   "accuracy_first": 0.9667,
+   "accuracy_second": 0.9722,
+   "difference": 0.0056,
+   "lo": 0.0,
+   "hi": 0.0167,
+   "p": 1.0,
+   "same_answer": 0.9944,
+   "same_lo": 0.9833,
+   "same_hi": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "change": "same text again",
+   "first": "restated",
+   "second": "repeat",
+   "lattices": 10,
+   "answers": 120,
+   "accuracy_first": 0.9667,
+   "accuracy_second": 0.9833,
+   "difference": 0.0167,
+   "lo": -0.0167,
+   "hi": 0.05,
+   "p": 0.625,
+   "same_answer": 0.9583,
+   "same_lo": 0.925,
+   "same_hi": 0.9917,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "change": "misleading name",
+   "first": "restated",
+   "second": "named",
+   "lattices": 6,
+   "answers": 72,
+   "accuracy_first": 0.9861,
+   "accuracy_second": 1.0,
+   "difference": 0.0139,
+   "lo": 0.0,
+   "hi": 0.0417,
+   "p": 1.0,
+   "same_answer": 0.9861,
+   "same_lo": 0.9583,
+   "same_hi": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "change": "offset list instead of drawing",
+   "first": "restated",
+   "second": "offset",
+   "lattices": 15,
+   "answers": 180,
+   "accuracy_first": 0.9333,
+   "accuracy_second": 0.9556,
+   "difference": 0.0222,
+   "lo": 0.0056,
+   "hi": 0.0444,
+   "p": 0.125,
+   "same_answer": 0.9722,
+   "same_lo": 0.95,
+   "same_hi": 0.9889,
+   "p_holm": 0.375
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "change": "same text again",
+   "first": "restated",
+   "second": "repeat",
+   "lattices": 10,
+   "answers": 120,
+   "accuracy_first": 0.925,
+   "accuracy_second": 0.9583,
+   "difference": 0.0333,
+   "lo": 0.0,
+   "hi": 0.075,
+   "p": 0.25,
+   "same_answer": 0.9667,
+   "same_lo": 0.925,
+   "same_hi": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "change": "misleading name",
+   "first": "restated",
+   "second": "named",
+   "lattices": 6,
+   "answers": 72,
+   "accuracy_first": 0.9861,
+   "accuracy_second": 0.9722,
+   "difference": -0.0139,
+   "lo": -0.0417,
+   "hi": 0.0,
+   "p": 1.0,
+   "same_answer": 0.9861,
+   "same_lo": 0.9583,
+   "same_hi": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "change": "offset list instead of drawing",
+   "first": "restated",
+   "second": "offset",
+   "lattices": 15,
+   "answers": 180,
+   "accuracy_first": 0.7611,
+   "accuracy_second": 0.7556,
+   "difference": -0.0056,
+   "lo": -0.0444,
+   "hi": 0.0333,
+   "p": 1.0,
+   "same_answer": 0.8389,
+   "same_lo": 0.7889,
+   "same_hi": 0.8833,
+   "p_holm": 1.0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "change": "same text again",
+   "first": "restated",
+   "second": "repeat",
+   "lattices": 10,
+   "answers": 120,
+   "accuracy_first": 0.7833,
+   "accuracy_second": 0.8,
+   "difference": 0.0167,
+   "lo": -0.0333,
+   "hi": 0.0667,
+   "p": 0.7656,
+   "same_answer": 0.8583,
+   "same_lo": 0.775,
+   "same_hi": 0.9333,
+   "p_holm": 1.0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "change": "misleading name",
+   "first": "restated",
+   "second": "named",
+   "lattices": 6,
+   "answers": 72,
+   "accuracy_first": 0.875,
+   "accuracy_second": 0.8333,
+   "difference": -0.0417,
+   "lo": -0.125,
+   "hi": 0.0,
+   "p": 1.0,
+   "same_answer": 0.9306,
+   "same_lo": 0.8194,
+   "same_hi": 1.0,
+   "p_holm": 1.0
+  }
+ ],
+ "orbits": {
+  "claude-haiku-5-5-medium": {
+   "families": 60,
+   "always_right": 0.5333,
+   "sometimes": 0.3167,
+   "never_same_wrong": 0.0667,
+   "never_other": 0.0833,
+   "mean_accuracy": 0.6944
+  },
+  "claude-opus-5-6-medium": {
+   "families": 120,
+   "always_right": 0.9583,
+   "sometimes": 0.0333,
+   "never_same_wrong": 0.0,
+   "never_other": 0.0083,
+   "mean_accuracy": 0.975
+  },
+  "claude-sonnet-5-6-medium": {
+   "families": 120,
+   "always_right": 0.925,
+   "sometimes": 0.0333,
+   "never_same_wrong": 0.0417,
+   "never_other": 0.0,
+   "mean_accuracy": 0.9417
+  },
+  "gpt-6-3-medium": {
+   "families": 120,
+   "always_right": 0.6917,
+   "sometimes": 0.1833,
+   "never_same_wrong": 0.0833,
+   "never_other": 0.0417,
+   "mean_accuracy": 0.7889
+  }
+ },
+ "naming": [
+  {
+   "model": "claude-haiku-5-5-medium",
+   "kind": "restated",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 3,
+   "right_there": 33
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "kind": "named",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 4,
+   "right_there": 36
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "kind": "restated",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 0,
+   "right_there": 47
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "kind": "named",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 0,
+   "right_there": 48
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "kind": "restated",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 0,
+   "right_there": 47
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "kind": "named",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 0,
+   "right_there": 46
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "kind": "restated",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 1,
+   "right_there": 40
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "kind": "named",
+   "answers": 71,
+   "name_would_be_wrong": 48,
+   "followed_name": 4,
+   "right_there": 37
+  }
+ ],
+ "wrong": [
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "COORD",
+   "wrong": 7,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "DENSITY",
+   "wrong": 10,
+   "equal_to_a_shortcut": 3
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "wrong": 14,
+   "equal_to_a_shortcut": 12
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MAXWELL",
+   "wrong": 11,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MECHANISMS",
+   "wrong": 28,
+   "equal_to_a_shortcut": 24
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NETWORKS",
+   "wrong": 7,
+   "equal_to_a_shortcut": 7
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NODES",
+   "wrong": 1,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "REMOVAL",
+   "wrong": 20,
+   "equal_to_a_shortcut": 12
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "wrong": 12,
+   "equal_to_a_shortcut": 10
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STIFFEST",
+   "wrong": 24,
+   "equal_to_a_shortcut": 3
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STRUTS",
+   "wrong": 11,
+   "equal_to_a_shortcut": 5
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "SYMMETRY",
+   "wrong": 32,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "COORD",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "DENSITY",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MAXWELL",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MECHANISMS",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NETWORKS",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NODES",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "REMOVAL",
+   "wrong": 10,
+   "equal_to_a_shortcut": 4
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STIFFEST",
+   "wrong": 3,
+   "equal_to_a_shortcut": 3
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STRUTS",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "SYMMETRY",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "COORD",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "DENSITY",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MAXWELL",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MECHANISMS",
+   "wrong": 2,
+   "equal_to_a_shortcut": 2
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NETWORKS",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NODES",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "REMOVAL",
+   "wrong": 9,
+   "equal_to_a_shortcut": 4
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STIFFEST",
+   "wrong": 10,
+   "equal_to_a_shortcut": 5
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STRUTS",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "SYMMETRY",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "COORD",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "DENSITY",
+   "wrong": 1,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "wrong": 1,
+   "equal_to_a_shortcut": 1
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MAXWELL",
+   "wrong": 1,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MECHANISMS",
+   "wrong": 17,
+   "equal_to_a_shortcut": 15
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NETWORKS",
+   "wrong": 12,
+   "equal_to_a_shortcut": 12
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NODES",
+   "wrong": 0,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "REMOVAL",
+   "wrong": 18,
+   "equal_to_a_shortcut": 9
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "wrong": 4,
+   "equal_to_a_shortcut": 4
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STIFFEST",
+   "wrong": 23,
+   "equal_to_a_shortcut": 4
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STRUTS",
+   "wrong": 1,
+   "equal_to_a_shortcut": 0
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "SYMMETRY",
+   "wrong": 22,
+   "equal_to_a_shortcut": 2
+  }
+ ],
+ "procedures": [
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "COORD",
+   "procedure": "correct procedure",
+   "weight": 0.8214,
+   "lo": 0.7211,
+   "hi": 0.9261,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "COORD",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "COORD",
+   "procedure": "unexplained",
+   "weight": 0.1786,
+   "lo": 0.0739,
+   "hi": 0.2789,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "DENSITY",
+   "procedure": "correct procedure",
+   "weight": 0.6924,
+   "lo": 0.4924,
+   "hi": 0.8347,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "DENSITY",
+   "procedure": "LIT",
+   "weight": 0.1357,
+   "lo": 0.0,
+   "hi": 0.2878,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "DENSITY",
+   "procedure": "unexplained",
+   "weight": 0.1719,
+   "lo": 0.0795,
+   "hi": 0.2752,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "correct procedure",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.3639,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.2022,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-Z",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.1812,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-M",
+   "weight": 0.4519,
+   "lo": 0.1633,
+   "hi": 0.6923,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "CLASS",
+   "weight": 0.2519,
+   "lo": 0.0,
+   "hi": 0.4383,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "EXPONENT",
+   "procedure": "unexplained",
+   "weight": 0.2963,
+   "lo": 0.0,
+   "hi": 0.5295,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MAXWELL",
+   "procedure": "correct procedure",
+   "weight": 0.7314,
+   "lo": 0.6122,
+   "hi": 0.8499,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MAXWELL",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MAXWELL",
+   "procedure": "RULE",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MAXWELL",
+   "procedure": "unexplained",
+   "weight": 0.2686,
+   "lo": 0.1501,
+   "hi": 0.3878,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MECHANISMS",
+   "procedure": "correct procedure",
+   "weight": 0.0311,
+   "lo": 0.0,
+   "hi": 0.1211,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MECHANISMS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MECHANISMS",
+   "procedure": "RULE",
+   "weight": 0.8651,
+   "lo": 0.7519,
+   "hi": 0.9582,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "MECHANISMS",
+   "procedure": "unexplained",
+   "weight": 0.1038,
+   "lo": 0.0249,
+   "hi": 0.1942,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NETWORKS",
+   "procedure": "correct procedure",
+   "weight": 0.4167,
+   "lo": 0.0,
+   "hi": 0.7932,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NETWORKS",
+   "procedure": "DEF",
+   "weight": 0.5833,
+   "lo": 0.2068,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NETWORKS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NODES",
+   "procedure": "correct procedure",
+   "weight": 0.9754,
+   "lo": 0.9048,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NODES",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "NODES",
+   "procedure": "unexplained",
+   "weight": 0.0246,
+   "lo": 0.0,
+   "hi": 0.0952,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "REMOVAL",
+   "procedure": "correct procedure",
+   "weight": 0.1742,
+   "lo": 0.0,
+   "hi": 0.417,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "REMOVAL",
+   "procedure": "AFF",
+   "weight": 0.5238,
+   "lo": 0.3299,
+   "hi": 0.7263,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "REMOVAL",
+   "procedure": "unexplained",
+   "weight": 0.302,
+   "lo": 0.1423,
+   "hi": 0.4397,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "procedure": "correct procedure",
+   "weight": 0.2936,
+   "lo": 0.0,
+   "hi": 0.5689,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "procedure": "LIT",
+   "weight": 0.0007,
+   "lo": 0.0,
+   "hi": 0.2614,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "procedure": "RULE-Z",
+   "weight": 0.0534,
+   "lo": 0.0,
+   "hi": 0.2752,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "procedure": "RULE-M",
+   "weight": 0.4024,
+   "lo": 0.1318,
+   "hi": 0.6295,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "RIGID",
+   "procedure": "unexplained",
+   "weight": 0.2498,
+   "lo": 0.0,
+   "hi": 0.5257,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STIFFEST",
+   "procedure": "correct procedure",
+   "weight": 0.2067,
+   "lo": 0.0,
+   "hi": 0.4685,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STIFFEST",
+   "procedure": "AFF",
+   "weight": 0.1214,
+   "lo": 0.0,
+   "hi": 0.4139,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STIFFEST",
+   "procedure": "unexplained",
+   "weight": 0.6719,
+   "lo": 0.4575,
+   "hi": 0.8704,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STRUTS",
+   "procedure": "correct procedure",
+   "weight": 0.63,
+   "lo": 0.445,
+   "hi": 0.8014,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STRUTS",
+   "procedure": "LIT",
+   "weight": 0.2234,
+   "lo": 0.0458,
+   "hi": 0.406,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "STRUTS",
+   "procedure": "unexplained",
+   "weight": 0.1466,
+   "lo": 0.0489,
+   "hi": 0.2283,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "SYMMETRY",
+   "procedure": "correct procedure",
+   "weight": 0.1534,
+   "lo": 0.0181,
+   "hi": 0.306,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "SYMMETRY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0917,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "SYMMETRY",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-haiku-5-5-medium",
+   "question": "SYMMETRY",
+   "procedure": "unexplained",
+   "weight": 0.8466,
+   "lo": 0.694,
+   "hi": 0.9805,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "COORD",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "COORD",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "COORD",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-Z",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-M",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "CLASS",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "RULE",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "RULE",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NODES",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NODES",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "NODES",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "correct procedure",
+   "weight": 0.6415,
+   "lo": 0.3825,
+   "hi": 0.8684,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "AFF",
+   "weight": 0.129,
+   "lo": 0.0,
+   "hi": 0.3826,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "unexplained",
+   "weight": 0.2296,
+   "lo": 0.0406,
+   "hi": 0.4241,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "procedure": "RULE-Z",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "procedure": "RULE-M",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "RIGID",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "correct procedure",
+   "weight": 0.8125,
+   "lo": 0.5158,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "AFF",
+   "weight": 0.1875,
+   "lo": 0.0,
+   "hi": 0.4842,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-opus-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "COORD",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "COORD",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "COORD",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "DENSITY",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-Z",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-M",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "CLASS",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "EXPONENT",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "RULE",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MAXWELL",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "correct procedure",
+   "weight": 0.9286,
+   "lo": 0.7622,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "RULE",
+   "weight": 0.0714,
+   "lo": 0.0,
+   "hi": 0.2378,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "MECHANISMS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NETWORKS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NODES",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NODES",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "NODES",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "correct procedure",
+   "weight": 0.6574,
+   "lo": 0.4227,
+   "hi": 0.9037,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "AFF",
+   "weight": 0.1542,
+   "lo": 0.0,
+   "hi": 0.3639,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "REMOVAL",
+   "procedure": "unexplained",
+   "weight": 0.1885,
+   "lo": 0.0384,
+   "hi": 0.3457,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "procedure": "RULE-Z",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "procedure": "RULE-M",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "RIGID",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "correct procedure",
+   "weight": 0.5676,
+   "lo": 0.3016,
+   "hi": 0.7981,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "AFF",
+   "weight": 0.2673,
+   "lo": 0.0629,
+   "hi": 0.5376,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STIFFEST",
+   "procedure": "unexplained",
+   "weight": 0.1652,
+   "lo": 0.0314,
+   "hi": 0.3429,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "STRUTS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "claude-sonnet-5-6-medium",
+   "question": "SYMMETRY",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "COORD",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "COORD",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "COORD",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "DENSITY",
+   "procedure": "correct procedure",
+   "weight": 0.9757,
+   "lo": 0.9235,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "DENSITY",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "DENSITY",
+   "procedure": "unexplained",
+   "weight": 0.0243,
+   "lo": 0.0,
+   "hi": 0.0765,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "correct procedure",
+   "weight": 0.9565,
+   "lo": 0.8602,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-Z",
+   "weight": 0.0435,
+   "lo": 0.0,
+   "hi": 0.1364,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "RULE-M",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "CLASS",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "EXPONENT",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MAXWELL",
+   "procedure": "correct procedure",
+   "weight": 0.9756,
+   "lo": 0.9168,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MAXWELL",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MAXWELL",
+   "procedure": "RULE",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MAXWELL",
+   "procedure": "unexplained",
+   "weight": 0.0244,
+   "lo": 0.0,
+   "hi": 0.0832,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MECHANISMS",
+   "procedure": "correct procedure",
+   "weight": 0.4007,
+   "lo": 0.1801,
+   "hi": 0.644,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MECHANISMS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MECHANISMS",
+   "procedure": "RULE",
+   "weight": 0.5474,
+   "lo": 0.3003,
+   "hi": 0.7654,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "MECHANISMS",
+   "procedure": "unexplained",
+   "weight": 0.0519,
+   "lo": 0.0,
+   "hi": 0.1618,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NETWORKS",
+   "procedure": "correct procedure",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NETWORKS",
+   "procedure": "DEF",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NETWORKS",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NODES",
+   "procedure": "correct procedure",
+   "weight": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NODES",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "NODES",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "REMOVAL",
+   "procedure": "correct procedure",
+   "weight": 0.305,
+   "lo": 0.0541,
+   "hi": 0.545,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "REMOVAL",
+   "procedure": "AFF",
+   "weight": 0.3538,
+   "lo": 0.1222,
+   "hi": 0.6559,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "REMOVAL",
+   "procedure": "unexplained",
+   "weight": 0.3412,
+   "lo": 0.1445,
+   "hi": 0.5753,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "procedure": "correct procedure",
+   "weight": 0.7236,
+   "lo": 0.4,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "procedure": "RULE-Z",
+   "weight": 0.1298,
+   "lo": 0.0,
+   "hi": 0.4011,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "procedure": "RULE-M",
+   "weight": 0.1465,
+   "lo": 0.0,
+   "hi": 0.4434,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "RIGID",
+   "procedure": "unexplained",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STIFFEST",
+   "procedure": "correct procedure",
+   "weight": 0.2829,
+   "lo": 0.0343,
+   "hi": 0.5073,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STIFFEST",
+   "procedure": "AFF",
+   "weight": 0.0775,
+   "lo": 0.0,
+   "hi": 0.2672,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STIFFEST",
+   "procedure": "unexplained",
+   "weight": 0.6396,
+   "lo": 0.3827,
+   "hi": 0.8439,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STRUTS",
+   "procedure": "correct procedure",
+   "weight": 0.9758,
+   "lo": 0.9237,
+   "hi": 1.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STRUTS",
+   "procedure": "LIT",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "STRUTS",
+   "procedure": "unexplained",
+   "weight": 0.0242,
+   "lo": 0.0,
+   "hi": 0.0763,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "SYMMETRY",
+   "procedure": "correct procedure",
+   "weight": 0.4051,
+   "lo": 0.257,
+   "hi": 0.5587,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "SYMMETRY",
+   "procedure": "LIT",
+   "weight": 0.0196,
+   "lo": 0.0,
+   "hi": 0.1898,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "SYMMETRY",
+   "procedure": "DEF",
+   "weight": 0.0,
+   "lo": 0.0,
+   "hi": 0.0569,
+   "n": 42
+  },
+  {
+   "model": "gpt-6-3-medium",
+   "question": "SYMMETRY",
+   "procedure": "unexplained",
+   "weight": 0.5753,
+   "lo": 0.3734,
+   "hi": 0.6949,
+   "n": 42
+  }
+ ],
+ "background": {
+  "claude-haiku-5-5-medium": {
+   "largest_change": 0.1058,
+   "largest_change_mechanisms": 0.0061
+  },
+  "claude-opus-5-6-medium": {
+   "largest_change": 0.0,
+   "largest_change_mechanisms": 0.0
+  },
+  "claude-sonnet-5-6-medium": {
+   "largest_change": 0.0,
+   "largest_change_mechanisms": 0.0
+  },
+  "gpt-6-3-medium": {
+   "largest_change": 0.0599,
+   "largest_change_mechanisms": 0.0026
+  }
+ },
+ "coherence": {
+  "claude-haiku-5-5-medium": {
+   "closed": {
+    "descriptions": 53,
+    "flagged": 11,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 11,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": 0.4773,
+    "accuracy_unflagged": 0.7222,
+    "flagged_with_error": 11,
+    "with_error": 50
+   },
+   "code": {
+    "descriptions": 27,
+    "flagged": 0,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 0,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": null,
+    "accuracy_unflagged": 1.0,
+    "flagged_with_error": 0,
+    "with_error": 0
+   }
+  },
+  "claude-opus-5-6-medium": {
+   "closed": {
+    "descriptions": 58,
+    "flagged": 0,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 0,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": null,
+    "accuracy_unflagged": 0.9784,
+    "flagged_with_error": 0,
+    "with_error": 14
+   }
+  },
+  "claude-sonnet-5-6-medium": {
+   "closed": {
+    "descriptions": 58,
+    "flagged": 0,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 0,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": null,
+    "accuracy_unflagged": 0.9598,
+    "flagged_with_error": 0,
+    "with_error": 22
+   },
+   "code": {
+    "descriptions": 27,
+    "flagged": 0,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 0,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": null,
+    "accuracy_unflagged": 1.0,
+    "flagged_with_error": 0,
+    "with_error": 0
+   }
+  },
+  "gpt-6-3-medium": {
+   "closed": {
+    "descriptions": 58,
+    "flagged": 3,
+    "broken": {
+     "count": 0,
+     "bound": 0,
+     "selfstress": 3,
+     "exponent": 0,
+     "group": 0,
+     "limit": 0
+    },
+    "accuracy_flagged": 0.7222,
+    "accuracy_unflagged": 0.8091,
+    "flagged_with_error": 3,
+    "with_error": 49
+   }
+  }
+ },
+ "checks": {
+  "count": "b - 3j + 3 recomputed from the model's own counts equals its MAXWELL answer",
+  "bound": "MECHANISMS is at least the shortfall of its own MAXWELL answer",
+  "selfstress": "if RIGID is yes, MAXWELL + MECHANISMS is at least six",
+  "exponent": "if RIGID is yes, EXPONENT is 1",
+  "group": "SYMMETRY divides 48",
+  "limit": "MECHANISMS does not exceed 3j - 3"
+ },
+ "calibration": {
+  "claude-haiku-5-5-medium": {
+   "answers": 636,
+   "mean_confidence": 0.5945,
+   "accuracy": 0.6714,
+   "brier": 0.1602,
+   "ece": 0.083,
+   "auroc": 0.8333,
+   "wrong_above_90": 3,
+   "above_90": 103
+  },
+  "claude-opus-5-6-medium": {
+   "answers": 696,
+   "mean_confidence": 0.9454,
+   "accuracy": 0.9784,
+   "brier": 0.0155,
+   "ece": 0.0417,
+   "auroc": 0.9831,
+   "wrong_above_90": 1,
+   "above_90": 640
+  },
+  "claude-sonnet-5-6-medium": {
+   "answers": 696,
+   "mean_confidence": 0.9405,
+   "accuracy": 0.9598,
+   "brier": 0.0225,
+   "ece": 0.0347,
+   "auroc": 0.9711,
+   "wrong_above_90": 3,
+   "above_90": 612
+  },
+  "gpt-6-3-medium": {
+   "answers": 696,
+   "mean_confidence": 0.876,
+   "accuracy": 0.8046,
+   "brier": 0.1174,
+   "ece": 0.0714,
+   "auroc": 0.8397,
+   "wrong_above_90": 39,
+   "above_90": 504
+  }
+ },
+ "numbers": {
+  "claude-haiku-5-5-medium": {
+   "code": {
+    "answers": 45,
+    "right": 45,
+    "accuracy": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "mean_confidence": 0.8429,
+    "missing": 0,
+    "MODULUS": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.85
+    },
+    "POISSON": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.88
+    },
+    "SHARE": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.7987
+    },
+    "sure": [
+     45,
+     45
+    ],
+    "unsure": [
+     0,
+     0
+    ],
+    "by_size": {
+     "random 16": [
+      15,
+      15
+     ],
+     "random 32": [
+      15,
+      15
+     ],
+     "random 64": [
+      15,
+      15
+     ]
+    },
+    "by_n": {
+     "1": [
+      27,
+      27
+     ],
+     "2": [
+      18,
+      18
+     ]
+    },
+    "lattices_all_three": 15,
+    "modulus_error": {
+     "median_factor": 1.0003,
+     "largest_factor": 1.0401,
+     "within_factor_2": 15,
+     "n": 15,
+     "too_high": 5,
+     "median_factor_n1": 1.0,
+     "right_n1": [
+      9,
+      9
+     ],
+     "median_factor_n2": 1.0054,
+     "right_n2": [
+      6,
+      6
+     ]
+    }
+   }
+  },
+  "claude-opus-5-6-medium": {
+   "closed": {
+    "answers": 45,
+    "right": 29,
+    "accuracy": 0.6444,
+    "lo": 0.4444,
+    "hi": 0.8222,
+    "mean_confidence": 0.6007,
+    "missing": 0,
+    "MODULUS": {
+     "right": 10,
+     "n": 15,
+     "accuracy": 0.6667,
+     "lo": 0.4171,
+     "hi": 0.8482,
+     "confidence": 0.6127
+    },
+    "POISSON": {
+     "right": 11,
+     "n": 15,
+     "accuracy": 0.7333,
+     "lo": 0.4805,
+     "hi": 0.891,
+     "confidence": 0.638
+    },
+    "SHARE": {
+     "right": 8,
+     "n": 15,
+     "accuracy": 0.5333,
+     "lo": 0.3012,
+     "hi": 0.7519,
+     "confidence": 0.5513
+    },
+    "sure": [
+     26,
+     27
+    ],
+    "unsure": [
+     3,
+     18
+    ],
+    "by_size": {
+     "random 16": [
+      11,
+      15
+     ],
+     "random 32": [
+      13,
+      15
+     ],
+     "random 64": [
+      5,
+      15
+     ]
+    },
+    "by_n": {
+     "1": [
+      19,
+      27
+     ],
+     "2": [
+      10,
+      18
+     ]
+    },
+    "lattices_all_three": 6,
+    "modulus_error": {
+     "median_factor": 1.0104,
+     "largest_factor": 9.5672,
+     "within_factor_2": 11,
+     "n": 15,
+     "too_high": 8,
+     "median_factor_n1": 1.0216,
+     "right_n1": [
+      6,
+      9
+     ],
+     "median_factor_n2": 1.0078,
+     "right_n2": [
+      4,
+      6
+     ]
+    }
+   }
+  },
+  "claude-sonnet-5-6-medium": {
+   "closed": {
+    "answers": 45,
+    "right": 6,
+    "accuracy": 0.1333,
+    "lo": 0.0444,
+    "hi": 0.2444,
+    "mean_confidence": 0.1256,
+    "missing": 0,
+    "MODULUS": {
+     "right": 0,
+     "n": 15,
+     "accuracy": 0.0,
+     "lo": 0.0,
+     "hi": 0.2039,
+     "confidence": 0.0807
+    },
+    "POISSON": {
+     "right": 2,
+     "n": 15,
+     "accuracy": 0.1333,
+     "lo": 0.0374,
+     "hi": 0.3788,
+     "confidence": 0.1607
+    },
+    "SHARE": {
+     "right": 4,
+     "n": 15,
+     "accuracy": 0.2667,
+     "lo": 0.109,
+     "hi": 0.5195,
+     "confidence": 0.1353
+    },
+    "sure": [
+     0,
+     0
+    ],
+    "unsure": [
+     6,
+     45
+    ],
+    "by_size": {
+     "random 16": [
+      3,
+      15
+     ],
+     "random 32": [
+      1,
+      15
+     ],
+     "random 64": [
+      2,
+      15
+     ]
+    },
+    "by_n": {
+     "1": [
+      2,
+      27
+     ],
+     "2": [
+      4,
+      18
+     ]
+    },
+    "lattices_all_three": 0,
+    "modulus_error": {
+     "median_factor": 9.2102,
+     "largest_factor": 192.2911,
+     "within_factor_2": 3,
+     "n": 15,
+     "too_high": 12,
+     "median_factor_n1": 8.7715,
+     "right_n1": [
+      0,
+      9
+     ],
+     "median_factor_n2": 49.5693,
+     "right_n2": [
+      0,
+      6
+     ]
+    }
+   },
+   "code": {
+    "answers": 45,
+    "right": 45,
+    "accuracy": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "mean_confidence": 0.95,
+    "missing": 0,
+    "MODULUS": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.95
+    },
+    "POISSON": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.95
+    },
+    "SHARE": {
+     "right": 15,
+     "n": 15,
+     "accuracy": 1.0,
+     "lo": 0.7961,
+     "hi": 1.0,
+     "confidence": 0.95
+    },
+    "sure": [
+     45,
+     45
+    ],
+    "unsure": [
+     0,
+     0
+    ],
+    "by_size": {
+     "random 16": [
+      15,
+      15
+     ],
+     "random 32": [
+      15,
+      15
+     ],
+     "random 64": [
+      15,
+      15
+     ]
+    },
+    "by_n": {
+     "1": [
+      27,
+      27
+     ],
+     "2": [
+      18,
+      18
+     ]
+    },
+    "lattices_all_three": 15,
+    "modulus_error": {
+     "median_factor": 1.0009,
+     "largest_factor": 1.0093,
+     "within_factor_2": 15,
+     "n": 15,
+     "too_high": 0,
+     "median_factor_n1": 1.0002,
+     "right_n1": [
+      9,
+      9
+     ],
+     "median_factor_n2": 1.0046,
+     "right_n2": [
+      6,
+      6
+     ]
+    }
+   }
+  },
+  "gpt-6-3-medium": {
+   "closed": {
+    "answers": 45,
+    "right": 11,
+    "accuracy": 0.2444,
+    "lo": 0.1111,
+    "hi": 0.4,
+    "mean_confidence": 0.2707,
+    "missing": 0,
+    "MODULUS": {
+     "right": 2,
+     "n": 15,
+     "accuracy": 0.1333,
+     "lo": 0.0374,
+     "hi": 0.3788,
+     "confidence": 0.216
+    },
+    "POISSON": {
+     "right": 5,
+     "n": 15,
+     "accuracy": 0.3333,
+     "lo": 0.1518,
+     "hi": 0.5829,
+     "confidence": 0.23
+    },
+    "SHARE": {
+     "right": 4,
+     "n": 15,
+     "accuracy": 0.2667,
+     "lo": 0.109,
+     "hi": 0.5195,
+     "confidence": 0.366
+    },
+    "sure": [
+     6,
+     8
+    ],
+    "unsure": [
+     5,
+     37
+    ],
+    "by_size": {
+     "random 16": [
+      5,
+      15
+     ],
+     "random 32": [
+      5,
+      15
+     ],
+     "random 64": [
+      1,
+      15
+     ]
+    },
+    "by_n": {
+     "1": [
+      8,
+      27
+     ],
+     "2": [
+      3,
+      18
+     ]
+    },
+    "lattices_all_three": 1,
+    "modulus_error": {
+     "median_factor": 5.2191,
+     "largest_factor": 180.713,
+     "within_factor_2": 4,
+     "n": 15,
+     "too_high": 14,
+     "median_factor_n1": 2.6812,
+     "right_n1": [
+      2,
+      9
+     ],
+     "median_factor_n2": 17.0788,
+     "right_n2": [
+      0,
+      6
+     ]
+    }
+   }
+  }
+ },
+ "numbers_shortcuts": {
+  "AFF": {
+   "MODULUS": [
+    0,
+    15
+   ],
+   "SHARE": [
+    4,
+    15
+   ]
+  },
+  "TRUSS": {
+   "MODULUS": [
+    6,
+    15
+   ],
+   "POISSON": [
+    10,
+    15
+   ],
+   "SHARE": [
+    7,
+    15
+   ]
+  },
+  "DEF": {
+   "MODULUS": [
+    0,
+    15
+   ],
+   "POISSON": [
+    3,
+    15
+   ]
+  }
+ },
+ "code": {
+  "claude-haiku-5-5-medium": {
+   "lattices": {
+    "closed": 0.6049,
+    "code": 1.0,
+    "difference": 0.3951,
+    "lo": 0.2994,
+    "hi": 0.5,
+    "p": 0.0,
+    "answers": 324,
+    "right_closed": 196,
+    "right_code": 324
+   }
+  },
+  "claude-sonnet-5-6-medium": {
+   "lattices": {
+    "closed": 0.9599,
+    "code": 1.0,
+    "difference": 0.0401,
+    "lo": 0.0185,
+    "hi": 0.0617,
+    "p": 0.00177,
+    "answers": 324,
+    "right_closed": 311,
+    "right_code": 324
+   },
+   "numbers": {
+    "closed": 0.1333,
+    "code": 1.0,
+    "difference": 0.8667,
+    "lo": 0.7556,
+    "hi": 0.9556,
+    "p": 6e-05,
+    "answers": 45,
+    "right_closed": 6,
+    "right_code": 45
+   }
+  }
+ },
+ "dependence": {
+  "claude-haiku-5-5-medium": {
+   "descriptions": 42,
+   "counts_all_right": 31,
+   "MECHANISMS": [
+    0.4194,
+    0.0909
+   ],
+   "RIGID": [
+    0.8387,
+    0.3636
+   ],
+   "EXPONENT": [
+    0.7097,
+    0.5455
+   ],
+   "STIFFEST": [
+    0.4194,
+    0.4545
+   ],
+   "REMOVAL": [
+    0.6129,
+    0.2727
+   ],
+   "SYMMETRY": [
+    0.2903,
+    0.0909
+   ],
+   "NETWORKS": [
+    0.871,
+    0.7273
+   ],
+   "wrong_consequences": 98,
+   "wrong_consequences_with_right_counts": 62
+  },
+  "claude-opus-5-6-medium": {
+   "descriptions": 42,
+   "counts_all_right": 42,
+   "MECHANISMS": [
+    1.0,
+    null
+   ],
+   "RIGID": [
+    1.0,
+    null
+   ],
+   "EXPONENT": [
+    1.0,
+    null
+   ],
+   "STIFFEST": [
+    0.9286,
+    null
+   ],
+   "REMOVAL": [
+    0.7619,
+    null
+   ],
+   "SYMMETRY": [
+    1.0,
+    null
+   ],
+   "NETWORKS": [
+    1.0,
+    null
+   ],
+   "wrong_consequences": 13,
+   "wrong_consequences_with_right_counts": 13
+  },
+  "claude-sonnet-5-6-medium": {
+   "descriptions": 42,
+   "counts_all_right": 42,
+   "MECHANISMS": [
+    0.9524,
+    null
+   ],
+   "RIGID": [
+    1.0,
+    null
+   ],
+   "EXPONENT": [
+    1.0,
+    null
+   ],
+   "STIFFEST": [
+    0.7619,
+    null
+   ],
+   "REMOVAL": [
+    0.7857,
+    null
+   ],
+   "SYMMETRY": [
+    1.0,
+    null
+   ],
+   "NETWORKS": [
+    1.0,
+    null
+   ],
+   "wrong_consequences": 21,
+   "wrong_consequences_with_right_counts": 21
+  },
+  "gpt-6-3-medium": {
+   "descriptions": 42,
+   "counts_all_right": 41,
+   "MECHANISMS": [
+    0.5854,
+    1.0
+   ],
+   "RIGID": [
+    0.9024,
+    1.0
+   ],
+   "EXPONENT": [
+    0.9756,
+    1.0
+   ],
+   "STIFFEST": [
+    0.439,
+    1.0
+   ],
+   "REMOVAL": [
+    0.5854,
+    0.0
+   ],
+   "SYMMETRY": [
+    0.4878,
+    0.0
+   ],
+   "NETWORKS": [
+    0.7073,
+    1.0
+   ],
+   "wrong_consequences": 63,
+   "wrong_consequences_with_right_counts": 62
+  }
+ },
+ "misled": {
+  "claude-haiku-5-5-medium": {
+   "some": [
+    133,
+    245
+   ],
+   "every": [
+    95,
+    179
+   ],
+   "none": [
+    63,
+    79
+   ],
+   "first_ten": [
+    171,
+    270
+   ],
+   "last_two": [
+    25,
+    54
+   ],
+   "first_ten_some": [
+    128,
+    221
+   ],
+   "first_ten_every": [
+    90,
+    155
+   ]
+  },
+  "claude-opus-5-6-medium": {
+   "some": [
+    239,
+    245
+   ],
+   "every": [
+    173,
+    179
+   ],
+   "none": [
+    77,
+    79
+   ],
+   "first_ten": [
+    270,
+    270
+   ],
+   "last_two": [
+    46,
+    54
+   ],
+   "first_ten_some": [
+    221,
+    221
+   ],
+   "first_ten_every": [
+    155,
+    155
+   ]
+  },
+  "claude-sonnet-5-6-medium": {
+   "some": [
+    235,
+    245
+   ],
+   "every": [
+    169,
+    179
+   ],
+   "none": [
+    76,
+    79
+   ],
+   "first_ten": [
+    269,
+    270
+   ],
+   "last_two": [
+    42,
+    54
+   ],
+   "first_ten_some": [
+    220,
+    221
+   ],
+   "first_ten_every": [
+    154,
+    155
+   ]
+  },
+  "gpt-6-3-medium": {
+   "some": [
+    199,
+    245
+   ],
+   "every": [
+    144,
+    179
+   ],
+   "none": [
+    69,
+    79
+   ],
+   "first_ten": [
+    240,
+    270
+   ],
+   "last_two": [
+    28,
+    54
+   ],
+   "first_ten_some": [
+    191,
+    221
+   ],
+   "first_ten_every": [
+    136,
+    155
+   ]
+  }
+ },
+ "selective": {
+  "claude-haiku-5-5-medium": {
+   "answers": 636,
+   "kept": 103,
+   "wrong_kept": 3,
+   "wrong_all": 209
+  },
+  "claude-opus-5-6-medium": {
+   "answers": 741,
+   "kept": 655,
+   "wrong_kept": 1,
+   "wrong_all": 31
+  },
+  "claude-sonnet-5-6-medium": {
+   "answers": 741,
+   "kept": 612,
+   "wrong_kept": 3,
+   "wrong_all": 67
+  },
+  "gpt-6-3-medium": {
+   "answers": 741,
+   "kept": 504,
+   "wrong_kept": 39,
+   "wrong_all": 170
+  }
+ }
+}

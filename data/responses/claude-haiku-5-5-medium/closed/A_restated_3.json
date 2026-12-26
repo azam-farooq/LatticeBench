@@ -1,0 +1,9 @@
+{
+ "provider": "Anthropic (agent with only a read and a write tool)",
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "seconds": 1901.4,
+ "tokens_reported": 116499,
+ "tool_calls": 2,
+ "date": "2026-12-23"
+}

@@ -1,0 +1,22 @@
+% written by scripts/12_tables.py
+\begin{tabular}{@{}llrrrrlrrr@{}}
+\toprule
+Model & Change & Lattices & before & after & difference & 95\,\% interval & $p$ & $p$ (Holm) & same \\
+\midrule
+Haiku 5.5 & same text again & 5 & 65.0 & 68.3 & $+3.3$ & $-6.7$ to $11.7$ & 0.750 & 1.000 & 66.7 \\
+Haiku 5.5 & offset list & 15 & 50.0 & 72.8 & $+22.8$ & $11.1$ to $35.0$ & 0.003 & 0.012 & 58.9 \\
+Haiku 5.5 & false name & 6 & 75.0 & 81.9 & $+6.9$ & $-13.9$ to $27.8$ & 0.656 & 1.000 & 72.2 \\
+\addlinespace
+Sonnet 5.6 & same text again & 10 & 92.5 & 95.8 & $+3.3$ & $0.0$ to $7.5$ & 0.250 & 1.000 & 96.7 \\
+Sonnet 5.6 & offset list & 15 & 93.3 & 95.6 & $+2.2$ & $0.6$ to $4.4$ & 0.125 & 0.375 & 97.2 \\
+Sonnet 5.6 & false name & 6 & 98.6 & 97.2 & $-1.4$ & $-4.2$ to $0.0$ & 1.000 & 1.000 & 98.6 \\
+\addlinespace
+Opus 5.6 & same text again & 10 & 96.7 & 98.3 & $+1.7$ & $-1.7$ to $5.0$ & 0.625 & 1.000 & 95.8 \\
+Opus 5.6 & offset list & 15 & 96.7 & 97.2 & $+0.6$ & $0.0$ to $1.7$ & 1.000 & 1.000 & 99.4 \\
+Opus 5.6 & false name & 6 & 98.6 & 100.0 & $+1.4$ & $0.0$ to $4.2$ & 1.000 & 1.000 & 98.6 \\
+\addlinespace
+GPT-6.3 & same text again & 10 & 78.3 & 80.0 & $+1.7$ & $-3.3$ to $6.7$ & 0.766 & 1.000 & 85.8 \\
+GPT-6.3 & offset list & 15 & 76.1 & 75.6 & $-0.6$ & $-4.4$ to $3.3$ & 1.000 & 1.000 & 83.9 \\
+GPT-6.3 & false name & 6 & 87.5 & 83.3 & $-4.2$ & $-12.5$ to $0.0$ & 1.000 & 1.000 & 93.1 \\
+\bottomrule
+\end{tabular}

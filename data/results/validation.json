@@ -1,0 +1,56 @@
+{
+ "lattices": 966,
+ "skipped": 34,
+ "descriptions": 2898,
+ "answers": 34776,
+ "disagreements": 0,
+ "list": [],
+ "beam_theories": {
+  "what": "largest difference of Young's modulus along x, y, z at 1 % density, Euler-Bernoulli one element against Timoshenko three elements",
+  "median": 0.00616,
+  "p95": 0.01777,
+  "largest": 0.05427
+ },
+ "removal": {
+  "what": "largest difference of the share of the modulus that is left without the marked strut, in percentage points",
+  "median": 0.0097,
+  "largest": 0.3419
+ },
+ "closed_forms": [
+  {
+   "case": "simple cubic, E along [001]",
+   "code_a": 0.333333,
+   "reference": 0.333333,
+   "error_percent": 2.2e-14,
+   "source": "three equal strut families, one of them loaded"
+  },
+  {
+   "case": "octet truss, E along [001]",
+   "code_a": 0.111111,
+   "reference": 0.111111,
+   "error_percent": 0.0003,
+   "source": "Deshpande, Fleck and Ashby 2001"
+  },
+  {
+   "case": "octet truss, E along [111]",
+   "code_a": 0.2,
+   "reference": 0.2,
+   "error_percent": 9e-05,
+   "source": "Deshpande, Fleck and Ashby 2001"
+  },
+  {
+   "case": "octet truss, shear modulus",
+   "code_a": 0.0833334,
+   "reference": 0.0833333,
+   "error_percent": 0.00011,
+   "source": "Deshpande, Fleck and Ashby 2001"
+  },
+  {
+   "case": "Kelvin, E along [001] over density squared",
+   "code_a": 0.600205,
+   "reference": 0.600211,
+   "error_percent": 0.0009,
+   "source": "Zhu, Knott and Mills 1997"
+  }
+ ]
+}

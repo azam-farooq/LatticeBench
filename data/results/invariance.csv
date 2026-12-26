@@ -1,0 +1,13 @@
+model,change,first,second,lattices,answers,accuracy_first,accuracy_second,difference,lo,hi,p,same_answer,same_lo,same_hi,p_holm
+claude-haiku-5-5-medium,offset list instead of drawing,restated,offset,15,180,0.5,0.7278,0.2278,0.1111,0.35,0.0029,0.5889,0.4778,0.7,0.0117
+claude-haiku-5-5-medium,same text again,restated,repeat,5,60,0.65,0.6833,0.0333,-0.0667,0.1167,0.75,0.6667,0.5667,0.7667,1.0
+claude-haiku-5-5-medium,misleading name,restated,named,6,72,0.75,0.8194,0.0694,-0.1389,0.2778,0.6562,0.7222,0.5694,0.875,1.0
+claude-opus-5-6-medium,offset list instead of drawing,restated,offset,15,180,0.9667,0.9722,0.0056,0.0,0.0167,1.0,0.9944,0.9833,1.0,1.0
+claude-opus-5-6-medium,same text again,restated,repeat,10,120,0.9667,0.9833,0.0167,-0.0167,0.05,0.625,0.9583,0.925,0.9917,1.0
+claude-opus-5-6-medium,misleading name,restated,named,6,72,0.9861,1.0,0.0139,0.0,0.0417,1.0,0.9861,0.9583,1.0,1.0
+claude-sonnet-5-6-medium,offset list instead of drawing,restated,offset,15,180,0.9333,0.9556,0.0222,0.0056,0.0444,0.125,0.9722,0.95,0.9889,0.375
+claude-sonnet-5-6-medium,same text again,restated,repeat,10,120,0.925,0.9583,0.0333,0.0,0.075,0.25,0.9667,0.925,1.0,1.0
+claude-sonnet-5-6-medium,misleading name,restated,named,6,72,0.9861,0.9722,-0.0139,-0.0417,0.0,1.0,0.9861,0.9583,1.0,1.0
+gpt-6-3-medium,offset list instead of drawing,restated,offset,15,180,0.7611,0.7556,-0.0056,-0.0444,0.0333,1.0,0.8389,0.7889,0.8833,1.0
+gpt-6-3-medium,same text again,restated,repeat,10,120,0.7833,0.8,0.0167,-0.0333,0.0667,0.7656,0.8583,0.775,0.9333,1.0
+gpt-6-3-medium,misleading name,restated,named,6,72,0.875,0.8333,-0.0417,-0.125,0.0,1.0,0.9306,0.8194,1.0,1.0

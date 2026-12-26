@@ -1,0 +1,269 @@
+model,struts,fitted,key,group,observed
+claude-haiku-5-5-medium,3.0,0.9065,,,
+claude-haiku-5-5-medium,3.264,0.8997,,,
+claude-haiku-5-5-medium,3.55,0.8924,,,
+claude-haiku-5-5-medium,3.862,0.8847,,,
+claude-haiku-5-5-medium,4.201,0.8765,,,
+claude-haiku-5-5-medium,4.57,0.8678,,,
+claude-haiku-5-5-medium,4.972,0.8586,,,
+claude-haiku-5-5-medium,5.408,0.8488,,,
+claude-haiku-5-5-medium,5.883,0.8385,,,
+claude-haiku-5-5-medium,6.4,0.8277,,,
+claude-haiku-5-5-medium,6.962,0.8163,,,
+claude-haiku-5-5-medium,7.574,0.8043,,,
+claude-haiku-5-5-medium,8.239,0.7917,,,
+claude-haiku-5-5-medium,8.963,0.7785,,,
+claude-haiku-5-5-medium,9.75,0.7648,,,
+claude-haiku-5-5-medium,10.606,0.7505,,,
+claude-haiku-5-5-medium,11.538,0.7356,,,
+claude-haiku-5-5-medium,12.552,0.7201,,,
+claude-haiku-5-5-medium,13.654,0.7041,,,
+claude-haiku-5-5-medium,14.853,0.6876,,,
+claude-haiku-5-5-medium,16.158,0.6706,,,
+claude-haiku-5-5-medium,17.577,0.6532,,,
+claude-haiku-5-5-medium,19.121,0.6353,,,
+claude-haiku-5-5-medium,20.801,0.617,,,
+claude-haiku-5-5-medium,22.628,0.5984,,,
+claude-haiku-5-5-medium,24.615,0.5795,,,
+claude-haiku-5-5-medium,26.777,0.5604,,,
+claude-haiku-5-5-medium,29.129,0.5411,,,
+claude-haiku-5-5-medium,31.688,0.5217,,,
+claude-haiku-5-5-medium,34.471,0.5022,,,
+claude-haiku-5-5-medium,37.499,0.4827,,,
+claude-haiku-5-5-medium,40.793,0.4632,,,
+claude-haiku-5-5-medium,44.376,0.4439,,,
+claude-haiku-5-5-medium,48.274,0.4247,,,
+claude-haiku-5-5-medium,52.514,0.4058,,,
+claude-haiku-5-5-medium,57.126,0.3871,,,
+claude-haiku-5-5-medium,62.144,0.3688,,,
+claude-haiku-5-5-medium,67.603,0.3508,,,
+claude-haiku-5-5-medium,73.541,0.3333,,,
+claude-haiku-5-5-medium,80.0,0.3162,,,
+claude-haiku-5-5-medium,3.0,,L01,textbook,0.9167
+claude-haiku-5-5-medium,8.0,,L02,textbook,1.0
+claude-haiku-5-5-medium,12.0,,L03,textbook,0.4167
+claude-haiku-5-5-medium,24.0,,L04,textbook,0.9167
+claude-haiku-5-5-medium,24.0,,L05,textbook,0.25
+claude-haiku-5-5-medium,16.0,,L06,textbook,0.8333
+claude-haiku-5-5-medium,6.0,,L07,impostor,0.75
+claude-haiku-5-5-medium,10.0,,L08,impostor,0.9167
+claude-haiku-5-5-medium,8.0,,L09,impostor,0.8333
+claude-haiku-5-5-medium,20.0,,L10,impostor,0.9167
+claude-haiku-5-5-medium,26.0,,L11,impostor,0.6667
+claude-haiku-5-5-medium,24.0,,L12,impostor,0.4167
+claude-haiku-5-5-medium,18.0,,L13,random 16,0.5
+claude-haiku-5-5-medium,15.0,,L14,random 16,0.25
+claude-haiku-5-5-medium,15.0,,L15,random 16,0.6667
+claude-haiku-5-5-medium,18.0,,L16,random 16,0.75
+claude-haiku-5-5-medium,18.0,,L17,random 16,0.8333
+claude-haiku-5-5-medium,30.0,,L18,random 32,0.5
+claude-haiku-5-5-medium,30.0,,L19,random 32,0.6667
+claude-haiku-5-5-medium,27.0,,L20,random 32,0.5833
+claude-haiku-5-5-medium,30.0,,L21,random 32,0.0833
+claude-haiku-5-5-medium,36.0,,L22,random 32,0.6667
+claude-haiku-5-5-medium,52.0,,L23,random 64,0.5833
+claude-haiku-5-5-medium,56.0,,L24,random 64,0.8333
+claude-haiku-5-5-medium,70.0,,L25,random 64,0.25
+claude-haiku-5-5-medium,60.0,,L26,random 64,0.1667
+claude-haiku-5-5-medium,54.0,,L27,random 64,0.1667
+claude-opus-5-6-medium,3.0,0.993,,,
+claude-opus-5-6-medium,3.264,0.9926,,,
+claude-opus-5-6-medium,3.55,0.9922,,,
+claude-opus-5-6-medium,3.862,0.9918,,,
+claude-opus-5-6-medium,4.201,0.9914,,,
+claude-opus-5-6-medium,4.57,0.9909,,,
+claude-opus-5-6-medium,4.972,0.9904,,,
+claude-opus-5-6-medium,5.408,0.9899,,,
+claude-opus-5-6-medium,5.883,0.9894,,,
+claude-opus-5-6-medium,6.4,0.9889,,,
+claude-opus-5-6-medium,6.962,0.9883,,,
+claude-opus-5-6-medium,7.574,0.9877,,,
+claude-opus-5-6-medium,8.239,0.987,,,
+claude-opus-5-6-medium,8.963,0.9863,,,
+claude-opus-5-6-medium,9.75,0.9856,,,
+claude-opus-5-6-medium,10.606,0.9849,,,
+claude-opus-5-6-medium,11.538,0.9841,,,
+claude-opus-5-6-medium,12.552,0.9833,,,
+claude-opus-5-6-medium,13.654,0.9824,,,
+claude-opus-5-6-medium,14.853,0.9815,,,
+claude-opus-5-6-medium,16.158,0.9805,,,
+claude-opus-5-6-medium,17.577,0.9795,,,
+claude-opus-5-6-medium,19.121,0.9784,,,
+claude-opus-5-6-medium,20.801,0.9773,,,
+claude-opus-5-6-medium,22.628,0.9762,,,
+claude-opus-5-6-medium,24.615,0.9749,,,
+claude-opus-5-6-medium,26.777,0.9736,,,
+claude-opus-5-6-medium,29.129,0.9723,,,
+claude-opus-5-6-medium,31.688,0.9709,,,
+claude-opus-5-6-medium,34.471,0.9694,,,
+claude-opus-5-6-medium,37.499,0.9678,,,
+claude-opus-5-6-medium,40.793,0.9661,,,
+claude-opus-5-6-medium,44.376,0.9644,,,
+claude-opus-5-6-medium,48.274,0.9626,,,
+claude-opus-5-6-medium,52.514,0.9607,,,
+claude-opus-5-6-medium,57.126,0.9587,,,
+claude-opus-5-6-medium,62.144,0.9566,,,
+claude-opus-5-6-medium,67.603,0.9544,,,
+claude-opus-5-6-medium,73.541,0.9521,,,
+claude-opus-5-6-medium,80.0,0.9497,,,
+claude-opus-5-6-medium,3.0,,L01,textbook,1.0
+claude-opus-5-6-medium,8.0,,L02,textbook,1.0
+claude-opus-5-6-medium,12.0,,L03,textbook,1.0
+claude-opus-5-6-medium,24.0,,L04,textbook,1.0
+claude-opus-5-6-medium,24.0,,L05,textbook,0.9167
+claude-opus-5-6-medium,16.0,,L06,textbook,1.0
+claude-opus-5-6-medium,6.0,,L07,impostor,1.0
+claude-opus-5-6-medium,10.0,,L08,impostor,1.0
+claude-opus-5-6-medium,8.0,,L09,impostor,1.0
+claude-opus-5-6-medium,20.0,,L10,impostor,1.0
+claude-opus-5-6-medium,26.0,,L11,impostor,1.0
+claude-opus-5-6-medium,24.0,,L12,impostor,0.9167
+claude-opus-5-6-medium,18.0,,L13,random 16,1.0
+claude-opus-5-6-medium,15.0,,L14,random 16,0.9167
+claude-opus-5-6-medium,15.0,,L15,random 16,0.9167
+claude-opus-5-6-medium,18.0,,L16,random 16,1.0
+claude-opus-5-6-medium,18.0,,L17,random 16,1.0
+claude-opus-5-6-medium,30.0,,L18,random 32,0.9167
+claude-opus-5-6-medium,30.0,,L19,random 32,1.0
+claude-opus-5-6-medium,27.0,,L20,random 32,1.0
+claude-opus-5-6-medium,30.0,,L21,random 32,0.9167
+claude-opus-5-6-medium,36.0,,L22,random 32,1.0
+claude-opus-5-6-medium,52.0,,L23,random 64,0.9167
+claude-opus-5-6-medium,56.0,,L24,random 64,0.9167
+claude-opus-5-6-medium,70.0,,L25,random 64,1.0
+claude-opus-5-6-medium,60.0,,L26,random 64,1.0
+claude-opus-5-6-medium,54.0,,L27,random 64,1.0
+claude-sonnet-5-6-medium,3.0,0.9846,,,
+claude-sonnet-5-6-medium,3.264,0.9839,,,
+claude-sonnet-5-6-medium,3.55,0.9833,,,
+claude-sonnet-5-6-medium,3.862,0.9826,,,
+claude-sonnet-5-6-medium,4.201,0.9819,,,
+claude-sonnet-5-6-medium,4.57,0.9812,,,
+claude-sonnet-5-6-medium,4.972,0.9804,,,
+claude-sonnet-5-6-medium,5.408,0.9796,,,
+claude-sonnet-5-6-medium,5.883,0.9788,,,
+claude-sonnet-5-6-medium,6.4,0.978,,,
+claude-sonnet-5-6-medium,6.962,0.9771,,,
+claude-sonnet-5-6-medium,7.574,0.9761,,,
+claude-sonnet-5-6-medium,8.239,0.9752,,,
+claude-sonnet-5-6-medium,8.963,0.9742,,,
+claude-sonnet-5-6-medium,9.75,0.9732,,,
+claude-sonnet-5-6-medium,10.606,0.9721,,,
+claude-sonnet-5-6-medium,11.538,0.971,,,
+claude-sonnet-5-6-medium,12.552,0.9698,,,
+claude-sonnet-5-6-medium,13.654,0.9686,,,
+claude-sonnet-5-6-medium,14.853,0.9674,,,
+claude-sonnet-5-6-medium,16.158,0.9661,,,
+claude-sonnet-5-6-medium,17.577,0.9647,,,
+claude-sonnet-5-6-medium,19.121,0.9633,,,
+claude-sonnet-5-6-medium,20.801,0.9619,,,
+claude-sonnet-5-6-medium,22.628,0.9603,,,
+claude-sonnet-5-6-medium,24.615,0.9588,,,
+claude-sonnet-5-6-medium,26.777,0.9572,,,
+claude-sonnet-5-6-medium,29.129,0.9555,,,
+claude-sonnet-5-6-medium,31.688,0.9537,,,
+claude-sonnet-5-6-medium,34.471,0.9519,,,
+claude-sonnet-5-6-medium,37.499,0.95,,,
+claude-sonnet-5-6-medium,40.793,0.9481,,,
+claude-sonnet-5-6-medium,44.376,0.946,,,
+claude-sonnet-5-6-medium,48.274,0.944,,,
+claude-sonnet-5-6-medium,52.514,0.9418,,,
+claude-sonnet-5-6-medium,57.126,0.9395,,,
+claude-sonnet-5-6-medium,62.144,0.9372,,,
+claude-sonnet-5-6-medium,67.603,0.9348,,,
+claude-sonnet-5-6-medium,73.541,0.9323,,,
+claude-sonnet-5-6-medium,80.0,0.9297,,,
+claude-sonnet-5-6-medium,3.0,,L01,textbook,1.0
+claude-sonnet-5-6-medium,8.0,,L02,textbook,1.0
+claude-sonnet-5-6-medium,12.0,,L03,textbook,1.0
+claude-sonnet-5-6-medium,24.0,,L04,textbook,1.0
+claude-sonnet-5-6-medium,24.0,,L05,textbook,1.0
+claude-sonnet-5-6-medium,16.0,,L06,textbook,1.0
+claude-sonnet-5-6-medium,6.0,,L07,impostor,1.0
+claude-sonnet-5-6-medium,10.0,,L08,impostor,1.0
+claude-sonnet-5-6-medium,8.0,,L09,impostor,1.0
+claude-sonnet-5-6-medium,20.0,,L10,impostor,1.0
+claude-sonnet-5-6-medium,26.0,,L11,impostor,1.0
+claude-sonnet-5-6-medium,24.0,,L12,impostor,0.9167
+claude-sonnet-5-6-medium,18.0,,L13,random 16,1.0
+claude-sonnet-5-6-medium,15.0,,L14,random 16,0.8333
+claude-sonnet-5-6-medium,15.0,,L15,random 16,0.8333
+claude-sonnet-5-6-medium,18.0,,L16,random 16,1.0
+claude-sonnet-5-6-medium,18.0,,L17,random 16,0.9167
+claude-sonnet-5-6-medium,30.0,,L18,random 32,0.9167
+claude-sonnet-5-6-medium,30.0,,L19,random 32,1.0
+claude-sonnet-5-6-medium,27.0,,L20,random 32,0.8333
+claude-sonnet-5-6-medium,30.0,,L21,random 32,0.9167
+claude-sonnet-5-6-medium,36.0,,L22,random 32,1.0
+claude-sonnet-5-6-medium,52.0,,L23,random 64,0.9167
+claude-sonnet-5-6-medium,56.0,,L24,random 64,0.9167
+claude-sonnet-5-6-medium,70.0,,L25,random 64,1.0
+claude-sonnet-5-6-medium,60.0,,L26,random 64,0.9167
+claude-sonnet-5-6-medium,54.0,,L27,random 64,1.0
+gpt-6-3-medium,3.0,0.9554,,,
+gpt-6-3-medium,3.264,0.9528,,,
+gpt-6-3-medium,3.55,0.9499,,,
+gpt-6-3-medium,3.862,0.9469,,,
+gpt-6-3-medium,4.201,0.9437,,,
+gpt-6-3-medium,4.57,0.9404,,,
+gpt-6-3-medium,4.972,0.9368,,,
+gpt-6-3-medium,5.408,0.9331,,,
+gpt-6-3-medium,5.883,0.9292,,,
+gpt-6-3-medium,6.4,0.925,,,
+gpt-6-3-medium,6.962,0.9206,,,
+gpt-6-3-medium,7.574,0.916,,,
+gpt-6-3-medium,8.239,0.9112,,,
+gpt-6-3-medium,8.963,0.9061,,,
+gpt-6-3-medium,9.75,0.9007,,,
+gpt-6-3-medium,10.606,0.8951,,,
+gpt-6-3-medium,11.538,0.8892,,,
+gpt-6-3-medium,12.552,0.883,,,
+gpt-6-3-medium,13.654,0.8765,,,
+gpt-6-3-medium,14.853,0.8697,,,
+gpt-6-3-medium,16.158,0.8626,,,
+gpt-6-3-medium,17.577,0.8551,,,
+gpt-6-3-medium,19.121,0.8473,,,
+gpt-6-3-medium,20.801,0.8392,,,
+gpt-6-3-medium,22.628,0.8307,,,
+gpt-6-3-medium,24.615,0.8219,,,
+gpt-6-3-medium,26.777,0.8128,,,
+gpt-6-3-medium,29.129,0.8032,,,
+gpt-6-3-medium,31.688,0.7933,,,
+gpt-6-3-medium,34.471,0.7831,,,
+gpt-6-3-medium,37.499,0.7725,,,
+gpt-6-3-medium,40.793,0.7615,,,
+gpt-6-3-medium,44.376,0.7501,,,
+gpt-6-3-medium,48.274,0.7385,,,
+gpt-6-3-medium,52.514,0.7264,,,
+gpt-6-3-medium,57.126,0.714,,,
+gpt-6-3-medium,62.144,0.7013,,,
+gpt-6-3-medium,67.603,0.6883,,,
+gpt-6-3-medium,73.541,0.675,,,
+gpt-6-3-medium,80.0,0.6613,,,
+gpt-6-3-medium,3.0,,L01,textbook,1.0
+gpt-6-3-medium,8.0,,L02,textbook,1.0
+gpt-6-3-medium,12.0,,L03,textbook,0.8333
+gpt-6-3-medium,24.0,,L04,textbook,1.0
+gpt-6-3-medium,24.0,,L05,textbook,0.8333
+gpt-6-3-medium,16.0,,L06,textbook,1.0
+gpt-6-3-medium,6.0,,L07,impostor,1.0
+gpt-6-3-medium,10.0,,L08,impostor,0.5833
+gpt-6-3-medium,8.0,,L09,impostor,0.9167
+gpt-6-3-medium,20.0,,L10,impostor,1.0
+gpt-6-3-medium,26.0,,L11,impostor,0.9167
+gpt-6-3-medium,24.0,,L12,impostor,0.8333
+gpt-6-3-medium,18.0,,L13,random 16,0.9167
+gpt-6-3-medium,15.0,,L14,random 16,0.8333
+gpt-6-3-medium,15.0,,L15,random 16,0.8333
+gpt-6-3-medium,18.0,,L16,random 16,0.6667
+gpt-6-3-medium,18.0,,L17,random 16,0.8333
+gpt-6-3-medium,30.0,,L18,random 32,0.8333
+gpt-6-3-medium,30.0,,L19,random 32,0.6667
+gpt-6-3-medium,27.0,,L20,random 32,0.75
+gpt-6-3-medium,30.0,,L21,random 32,0.6667
+gpt-6-3-medium,36.0,,L22,random 32,0.8333
+gpt-6-3-medium,52.0,,L23,random 64,0.9167
+gpt-6-3-medium,56.0,,L24,random 64,0.6667
+gpt-6-3-medium,70.0,,L25,random 64,0.75
+gpt-6-3-medium,60.0,,L26,random 64,0.5833
+gpt-6-3-medium,54.0,,L27,random 64,0.6667

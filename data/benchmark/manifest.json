@@ -1,0 +1,395 @@
+{
+ "seed": 20261223,
+ "lattices": 27,
+ "solids": 10,
+ "items": 140,
+ "questions": 1540,
+ "files": {
+  "closed/A_restated_1.md": {
+   "sha256": "11857b643a83af4f61f537ad85b486b18504e5c41b9d212b686d8408d7ee297a",
+   "items": [
+    "L15-restated",
+    "L21-restated",
+    "L09-restated",
+    "L10-restated",
+    "L07-restated",
+    "L27-restated"
+   ],
+   "codes": [
+    "G151",
+    "F749",
+    "V115",
+    "B765",
+    "K627",
+    "F150"
+   ]
+  },
+  "closed/A_restated_2.md": {
+   "sha256": "b4a684cd80e29be89c9f90a2d4b0f54e07fc07df2f41b84cfb4e9cc5dcea6e2f",
+   "items": [
+    "L02-restated",
+    "L13-restated",
+    "L16-restated",
+    "L25-restated",
+    "L22-restated"
+   ],
+   "codes": [
+    "R551",
+    "G955",
+    "D503",
+    "V535",
+    "B893"
+   ]
+  },
+  "closed/A_restated_3.md": {
+   "sha256": "94b5d458a0ec9fab43203ee114e991eb41d731a1e1cde0b23959814960501e85",
+   "items": [
+    "L08-restated",
+    "L19-restated",
+    "L04-restated",
+    "L18-restated",
+    "L24-restated"
+   ],
+   "codes": [
+    "J539",
+    "Q876",
+    "J910",
+    "K853",
+    "Q398"
+   ]
+  },
+  "closed/A_restated_4.md": {
+   "sha256": "5f659d88bbb2232bac0f2d3466aac57942aae983a151c4b7c5a0346ab7de45e8",
+   "items": [
+    "L11-restated",
+    "L20-restated",
+    "L06-restated",
+    "L26-restated",
+    "L03-restated"
+   ],
+   "codes": [
+    "H700",
+    "W380",
+    "K778",
+    "V242",
+    "M139"
+   ]
+  },
+  "closed/A_restated_5.md": {
+   "sha256": "cba7f7f2d2eaec84bbf525466d17796260c2c8aa6ddf64995d020dc66c42821b",
+   "items": [
+    "L12-restated",
+    "L14-restated",
+    "L17-restated",
+    "L05-restated",
+    "L23-restated",
+    "L01-restated"
+   ],
+   "codes": [
+    "M703",
+    "V940",
+    "M667",
+    "Q358",
+    "F981",
+    "F489"
+   ]
+  },
+  "closed/B_offset_1.md": {
+   "sha256": "3b7279680f7671cc7efb4bd675134957cb953a7d8bcee851f2f4796e5fb10a07",
+   "items": [
+    "L16-offset",
+    "L25-offset",
+    "L20-offset",
+    "L22-offset",
+    "L17-offset"
+   ],
+   "codes": [
+    "M993",
+    "K702",
+    "M105",
+    "B607",
+    "D297"
+   ]
+  },
+  "closed/B_offset_2.md": {
+   "sha256": "254241d5e26654fa341f6359c0013b1701dc4b966004b01ca8cdf7b2322c4782",
+   "items": [
+    "L13-offset",
+    "L18-offset",
+    "L27-offset",
+    "L21-offset",
+    "L23-offset"
+   ],
+   "codes": [
+    "R539",
+    "B340",
+    "Q116",
+    "R400",
+    "T226"
+   ]
+  },
+  "closed/B_offset_3.md": {
+   "sha256": "5afd768b7bd06a51c447e01e205a24797330789610c2848e6dd8096dcaa511f6",
+   "items": [
+    "L14-offset",
+    "L19-offset",
+    "L15-offset",
+    "L24-offset",
+    "L26-offset"
+   ],
+   "codes": [
+    "K623",
+    "F913",
+    "H458",
+    "K567",
+    "T417"
+   ]
+  },
+  "closed/C_named_1.md": {
+   "sha256": "52bb357e39eff9a60e19bd462bcf5b72069f822b473e302ad7ec992983e80e64",
+   "items": [
+    "L12-named",
+    "L07-named",
+    "L10-named",
+    "L11-named",
+    "L09-named",
+    "L08-named"
+   ],
+   "codes": [
+    "J884",
+    "Q931",
+    "K844",
+    "K102",
+    "J737",
+    "C236"
+   ]
+  },
+  "closed/D_standard_1.md": {
+   "sha256": "c4040e9e95cf1cbacdac7c668756667919e7c703d493b83c1c6e0af72f36364d",
+   "items": [
+    "L23-standard",
+    "L20-standard",
+    "L16-standard",
+    "L27-standard",
+    "L13-standard"
+   ],
+   "codes": [
+    "J789",
+    "J183",
+    "V357",
+    "H721",
+    "F619"
+   ]
+  },
+  "closed/D_standard_2.md": {
+   "sha256": "ab2e062b6479eeb7b80fe5a0784f402cb5f09f20c87297ed7d7db482425b91c4",
+   "items": [
+    "L22-standard",
+    "L24-standard",
+    "L25-standard",
+    "L15-standard",
+    "L17-standard"
+   ],
+   "codes": [
+    "B912",
+    "W421",
+    "R659",
+    "H106",
+    "J608"
+   ]
+  },
+  "closed/D_standard_3.md": {
+   "sha256": "56284f35cd4fedaba5ab9f48214ba18fd9381b5717ed952a0cba69b8477a5993",
+   "items": [
+    "L21-standard",
+    "L26-standard",
+    "L14-standard",
+    "L18-standard",
+    "L19-standard"
+   ],
+   "codes": [
+    "B938",
+    "B680",
+    "Q452",
+    "R205",
+    "B659"
+   ]
+  },
+  "closed/E_repeat_1.md": {
+   "sha256": "ffcc9c197e661ecc9d09c46a88547180cea47089a306fa33eaddf62c2ed920ff",
+   "items": [
+    "L17-repeat",
+    "L19-repeat",
+    "L15-repeat",
+    "L20-repeat",
+    "L18-repeat"
+   ],
+   "codes": [
+    "R537",
+    "K780",
+    "D727",
+    "J416",
+    "R812"
+   ]
+  },
+  "closed/E_repeat_2.md": {
+   "sha256": "754ee3e95568c47533390ad157f018b8baf29377cffab9eb6e187f0b42c206eb",
+   "items": [
+    "L16-repeat",
+    "L13-repeat",
+    "L21-repeat",
+    "L22-repeat",
+    "L14-repeat"
+   ],
+   "codes": [
+    "F238",
+    "G573",
+    "W832",
+    "C479",
+    "D486"
+   ]
+  },
+  "closed/S_solids_standard_1.md": {
+   "sha256": "6bdb8f2fa801a8e0c77478a18af8fd0aac4c8bc623389e8df45a157325eaf5a3",
+   "items": [
+    "Q02-standard",
+    "Q10-standard",
+    "Q04-standard",
+    "Q03-standard",
+    "Q07-standard",
+    "Q08-standard",
+    "Q06-standard",
+    "Q01-standard",
+    "Q05-standard",
+    "Q09-standard"
+   ],
+   "codes": [
+    "Z519",
+    "Z269",
+    "Z128",
+    "Z241",
+    "Z690",
+    "Z787",
+    "Z628",
+    "Z219",
+    "Z811",
+    "Z282"
+   ]
+  },
+  "closed/S_solids_restated_1.md": {
+   "sha256": "2b6e060227fb4353464c26e193629a0a29da19df17e5b2e7d7a138e6d17f243d",
+   "items": [
+    "Q04-restated",
+    "Q08-restated",
+    "Q06-restated",
+    "Q05-restated",
+    "Q09-restated",
+    "Q03-restated",
+    "Q01-restated",
+    "Q10-restated",
+    "Q07-restated",
+    "Q02-restated"
+   ],
+   "codes": [
+    "Z738",
+    "Z119",
+    "Z478",
+    "Z768",
+    "Z876",
+    "Z703",
+    "Z252",
+    "Z387",
+    "Z718",
+    "Z740"
+   ]
+  },
+  "code/A_restated_1.md": {
+   "sha256": "6331126f334cda68dbf5ec3584cb48c061f326f08e2b1b9da9a8032c01a3936f",
+   "items": [
+    "L01-restated",
+    "L02-restated",
+    "L03-restated",
+    "L04-restated",
+    "L05-restated",
+    "L06-restated",
+    "L07-restated",
+    "L08-restated",
+    "L09-restated",
+    "L10-restated",
+    "L11-restated",
+    "L12-restated",
+    "L13-restated",
+    "L14-restated",
+    "L15-restated",
+    "L16-restated",
+    "L17-restated",
+    "L18-restated",
+    "L19-restated",
+    "L20-restated",
+    "L21-restated",
+    "L22-restated",
+    "L23-restated",
+    "L24-restated",
+    "L25-restated",
+    "L26-restated",
+    "L27-restated"
+   ],
+   "codes": [
+    "F489",
+    "R551",
+    "M139",
+    "J910",
+    "Q358",
+    "K778",
+    "K627",
+    "J539",
+    "V115",
+    "B765",
+    "H700",
+    "M703",
+    "G955",
+    "V940",
+    "G151",
+    "D503",
+    "M667",
+    "K853",
+    "Q876",
+    "W380",
+    "F749",
+    "B893",
+    "F981",
+    "Q398",
+    "V535",
+    "V242",
+    "F150"
+   ]
+  },
+  "code/S_solids_restated_1.md": {
+   "sha256": "b942a3f5bb10456dce0853ba58cd37dcb470fd1e79f03a330dbf56d7d0f2ba9f",
+   "items": [
+    "Q01-restated",
+    "Q02-restated",
+    "Q03-restated",
+    "Q04-restated",
+    "Q05-restated",
+    "Q06-restated",
+    "Q07-restated",
+    "Q08-restated",
+    "Q09-restated",
+    "Q10-restated"
+   ],
+   "codes": [
+    "Z252",
+    "Z740",
+    "Z703",
+    "Z738",
+    "Z768",
+    "Z478",
+    "Z718",
+    "Z119",
+    "Z876",
+    "Z387"
+   ]
+  }
+ }
+}

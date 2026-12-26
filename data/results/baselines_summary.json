@@ -1,0 +1,102 @@
+{
+ "literal reader": {
+  "accuracy": 0.3457,
+  "lo": 0.2932,
+  "hi": 0.4012,
+  "by_question": {
+   "NODES": 0.0,
+   "STRUTS": 0.0741,
+   "COORD": 0.1852,
+   "DENSITY": 0.0741,
+   "NETWORKS": 0.7778,
+   "SYMMETRY": 0.7778,
+   "MAXWELL": 0.0,
+   "MECHANISMS": 0.0,
+   "RIGID": 0.6667,
+   "EXPONENT": 0.4815,
+   "STIFFEST": 0.6296,
+   "REMOVAL": 0.4815
+  },
+  "by_level": {
+   "1": 0.0864,
+   "2": 0.5432,
+   "3": 0.2222,
+   "4": 0.5309
+  }
+ },
+ "textbook rules": {
+  "accuracy": 0.7191,
+  "lo": 0.6667,
+  "hi": 0.7747,
+  "by_question": {
+   "NODES": 1.0,
+   "STRUTS": 1.0,
+   "COORD": 1.0,
+   "DENSITY": 1.0,
+   "NETWORKS": 0.7778,
+   "SYMMETRY": 0.2222,
+   "MAXWELL": 1.0,
+   "MECHANISMS": 0.3704,
+   "RIGID": 0.6667,
+   "EXPONENT": 0.4815,
+   "STIFFEST": 0.6296,
+   "REMOVAL": 0.4815
+  },
+  "by_level": {
+   "1": 1.0,
+   "2": 0.6667,
+   "3": 0.679,
+   "4": 0.5309
+  }
+ },
+ "best constant": {
+  "accuracy": 0.3426,
+  "lo": 0.2994,
+  "hi": 0.3858,
+  "by_question": {
+   "NODES": 0.2222,
+   "STRUTS": 0.1111,
+   "COORD": 0.2593,
+   "DENSITY": 0.1111,
+   "NETWORKS": 0.7778,
+   "SYMMETRY": 0.2222,
+   "MAXWELL": 0.2593,
+   "MECHANISMS": 0.3333,
+   "RIGID": 0.5926,
+   "EXPONENT": 0.5926,
+   "STIFFEST": 0.3333,
+   "REMOVAL": 0.2963
+  },
+  "by_level": {
+   "1": 0.1975,
+   "2": 0.3704,
+   "3": 0.3951,
+   "4": 0.4074
+  }
+ },
+ "trained model": {
+  "accuracy": 0.8364,
+  "lo": 0.784,
+  "hi": 0.8858,
+  "by_question": {
+   "NODES": 1.0,
+   "STRUTS": 1.0,
+   "COORD": 1.0,
+   "DENSITY": 1.0,
+   "NETWORKS": 0.8519,
+   "SYMMETRY": 0.5926,
+   "MAXWELL": 1.0,
+   "MECHANISMS": 0.5185,
+   "RIGID": 0.963,
+   "EXPONENT": 0.8889,
+   "STIFFEST": 0.6296,
+   "REMOVAL": 0.5926
+  },
+  "by_level": {
+   "1": 1.0,
+   "2": 0.8148,
+   "3": 0.8272,
+   "4": 0.7037
+  }
+ }
+}

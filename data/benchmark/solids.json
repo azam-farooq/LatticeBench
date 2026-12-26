@@ -1,0 +1,152 @@
+[
+ {
+  "key": "Q01",
+  "group": "textbook",
+  "name": "Schwarz primitive",
+  "formula": "cos(X) + cos(Y) + cos(Z)",
+  "rule": "<=",
+  "c": 0.0,
+  "truth": {
+   "VOLUME": 50.01198097511575,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 48,
+   "SWAP": "yes"
+  }
+ },
+ {
+  "key": "Q02",
+  "group": "textbook",
+  "name": "double primitive",
+  "formula": "cos(X) + cos(Y) + cos(Z)",
+  "rule": "||>=",
+  "c": 0.6,
+  "truth": {
+   "VOLUME": 65.673828125,
+   "SOLIDNETS": 2,
+   "VOIDNETS": 1,
+   "SYMMETRY": 48,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q03",
+  "group": "textbook",
+  "name": "gyroid network",
+  "formula": "sin(X)cos(Y) + sin(Y)cos(Z) + sin(Z)cos(X)",
+  "rule": "<=",
+  "c": -0.5,
+  "truth": {
+   "VOLUME": 33.79448784722222,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 24,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q04",
+  "group": "textbook",
+  "name": "gyroid sheet",
+  "formula": "sin(X)cos(Y) + sin(Y)cos(Z) + sin(Z)cos(X)",
+  "rule": "||<=",
+  "c": 0.4,
+  "truth": {
+   "VOLUME": 25.755931712962965,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 2,
+   "SYMMETRY": 48,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q05",
+  "group": "textbook",
+  "name": "Schwarz diamond",
+  "formula": "cos(X)cos(Y)cos(Z) - sin(X)sin(Y)sin(Z)",
+  "rule": "<=",
+  "c": 0.0,
+  "truth": {
+   "VOLUME": 50.0,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 48,
+   "SWAP": "yes"
+  }
+ },
+ {
+  "key": "Q06",
+  "group": "textbook",
+  "name": "I-WP network",
+  "formula": "2cos(X)cos(Y) + 2cos(Y)cos(Z) + 2cos(Z)cos(X) - cos(2X) - cos(2Y) - cos(2Z)",
+  "rule": "<=",
+  "c": 0.0,
+  "truth": {
+   "VOLUME": 46.89670138888889,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 48,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q07",
+  "group": "unnamed",
+  "name": "",
+  "formula": "cos(X) + cos(Y) + cos(X)cos(Z)",
+  "rule": "<=",
+  "c": 0.0,
+  "truth": {
+   "VOLUME": 50.0,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 8,
+   "SWAP": "yes"
+  }
+ },
+ {
+  "key": "Q08",
+  "group": "unnamed",
+  "name": "",
+  "formula": "sin(Y) + 0.5cos(2X) - 2cos(X)cos(Y)cos(Z) + sin(Z)",
+  "rule": "||<=",
+  "c": 0.4,
+  "truth": {
+   "VOLUME": 22.254774305555554,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 2,
+   "SYMMETRY": 16,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q09",
+  "group": "unnamed",
+  "name": "",
+  "formula": "cos(X)cos(Y) + cos(Z)cos(X) + 2sin(X)cos(Y) - 0.5sin(X)sin(Y)",
+  "rule": "||>=",
+  "c": 0.5,
+  "truth": {
+   "VOLUME": 73.44563802083334,
+   "SOLIDNETS": 2,
+   "VOIDNETS": 1,
+   "SYMMETRY": 2,
+   "SWAP": "no"
+  }
+ },
+ {
+  "key": "Q10",
+  "group": "unnamed",
+  "name": "",
+  "formula": "cos(X) + cos(Y) + 0.5cos(2Z) + cos(X)cos(Y)cos(Z)",
+  "rule": ">=",
+  "c": 0.5,
+  "truth": {
+   "VOLUME": 34.71408420138889,
+   "SOLIDNETS": 1,
+   "VOIDNETS": 1,
+   "SYMMETRY": 16,
+   "SWAP": "no"
+  }
+ }
+]

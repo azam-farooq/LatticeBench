@@ -1,0 +1,24 @@
+% written by scripts/12_tables.py
+\begin{tabular}{@{}lrlrrrrrr@{}}
+\toprule
+& \multicolumn{7}{c}{Core set} & Numbers \\ \cmidrule(lr){2-8}\cmidrule(l){9-9}
+& All & 95\,\% interval & Level 1 & Level 2 & Level 3 & Level 4 & All twelve & All \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Reasoning alone}} \\
+Haiku 5.5 & 60.5 & 50.0--70.1 & 77.8 & 59.3 & 53.1 & 51.9 & 1/27 & -- \\
+Sonnet 5.6 & 96.0 & 93.8--98.1 & 100.0 & 100.0 & 98.8 & 85.2 & 17/27 & 13.3 \\
+Opus 5.6 & 97.5 & 96.0--98.8 & 100.0 & 100.0 & 100.0 & 90.1 & 19/27 & 64.4 \\
+GPT-6.3 & 82.7 & 77.8--87.7 & 98.8 & 79.0 & 85.2 & 67.9 & 6/27 & 24.4 \\
+\addlinespace
+\multicolumn{9}{@{}l}{\emph{With a program of their own}} \\
+Haiku 5.5 & 100.0 & 100.0--100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 27/27 & 100.0 \\
+Sonnet 5.6 & 100.0 & 100.0--100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 27/27 & 100.0 \\
+\addlinespace
+\multicolumn{9}{@{}l}{\emph{Without a language model}} \\
+Trained model & 83.6 & 78.4--88.6 & 100.0 & 81.5 & 82.7 & 70.4 & 7/27 & -- \\
+Textbook reader & 71.9 & 66.7--77.5 & 100.0 & 66.7 & 67.9 & 53.1 & 2/27 & -- \\
+Literal reader & 34.6 & 29.3--40.1 & 8.6 & 54.3 & 22.2 & 53.1 & 0/27 & -- \\
+Best constant & 34.3 & 29.9--38.6 & 19.8 & 37.0 & 39.5 & 40.7 & 0/27 & -- \\
+Analysis with ball joints & -- & -- & -- & -- & -- & -- & -- & 51.1 \\
+\bottomrule
+\end{tabular}

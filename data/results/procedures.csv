@@ -1,0 +1,177 @@
+model,question,procedure,weight,lo,hi,n
+claude-haiku-5-5-medium,COORD,correct procedure,0.8214,0.7211,0.9261,42
+claude-haiku-5-5-medium,COORD,LIT,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,COORD,unexplained,0.1786,0.0739,0.2789,42
+claude-haiku-5-5-medium,DENSITY,correct procedure,0.6924,0.4924,0.8347,42
+claude-haiku-5-5-medium,DENSITY,LIT,0.1357,0.0,0.2878,42
+claude-haiku-5-5-medium,DENSITY,unexplained,0.1719,0.0795,0.2752,42
+claude-haiku-5-5-medium,EXPONENT,correct procedure,0.0,0.0,0.3639,42
+claude-haiku-5-5-medium,EXPONENT,LIT,0.0,0.0,0.2022,42
+claude-haiku-5-5-medium,EXPONENT,RULE-Z,0.0,0.0,0.1812,42
+claude-haiku-5-5-medium,EXPONENT,RULE-M,0.4519,0.1633,0.6923,42
+claude-haiku-5-5-medium,EXPONENT,CLASS,0.2519,0.0,0.4383,42
+claude-haiku-5-5-medium,EXPONENT,unexplained,0.2963,0.0,0.5295,42
+claude-haiku-5-5-medium,MAXWELL,correct procedure,0.7314,0.6122,0.8499,42
+claude-haiku-5-5-medium,MAXWELL,LIT,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,MAXWELL,RULE,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,MAXWELL,unexplained,0.2686,0.1501,0.3878,42
+claude-haiku-5-5-medium,MECHANISMS,correct procedure,0.0311,0.0,0.1211,42
+claude-haiku-5-5-medium,MECHANISMS,LIT,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,MECHANISMS,RULE,0.8651,0.7519,0.9582,42
+claude-haiku-5-5-medium,MECHANISMS,unexplained,0.1038,0.0249,0.1942,42
+claude-haiku-5-5-medium,NETWORKS,correct procedure,0.4167,0.0,0.7932,42
+claude-haiku-5-5-medium,NETWORKS,DEF,0.5833,0.2068,1.0,42
+claude-haiku-5-5-medium,NETWORKS,unexplained,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,NODES,correct procedure,0.9754,0.9048,1.0,42
+claude-haiku-5-5-medium,NODES,LIT,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,NODES,unexplained,0.0246,0.0,0.0952,42
+claude-haiku-5-5-medium,REMOVAL,correct procedure,0.1742,0.0,0.417,42
+claude-haiku-5-5-medium,REMOVAL,AFF,0.5238,0.3299,0.7263,42
+claude-haiku-5-5-medium,REMOVAL,unexplained,0.302,0.1423,0.4397,42
+claude-haiku-5-5-medium,RIGID,correct procedure,0.2936,0.0,0.5689,42
+claude-haiku-5-5-medium,RIGID,LIT,0.0007,0.0,0.2614,42
+claude-haiku-5-5-medium,RIGID,RULE-Z,0.0534,0.0,0.2752,42
+claude-haiku-5-5-medium,RIGID,RULE-M,0.4024,0.1318,0.6295,42
+claude-haiku-5-5-medium,RIGID,unexplained,0.2498,0.0,0.5257,42
+claude-haiku-5-5-medium,STIFFEST,correct procedure,0.2067,0.0,0.4685,42
+claude-haiku-5-5-medium,STIFFEST,AFF,0.1214,0.0,0.4139,42
+claude-haiku-5-5-medium,STIFFEST,unexplained,0.6719,0.4575,0.8704,42
+claude-haiku-5-5-medium,STRUTS,correct procedure,0.63,0.445,0.8014,42
+claude-haiku-5-5-medium,STRUTS,LIT,0.2234,0.0458,0.406,42
+claude-haiku-5-5-medium,STRUTS,unexplained,0.1466,0.0489,0.2283,42
+claude-haiku-5-5-medium,SYMMETRY,correct procedure,0.1534,0.0181,0.306,42
+claude-haiku-5-5-medium,SYMMETRY,LIT,0.0,0.0,0.0917,42
+claude-haiku-5-5-medium,SYMMETRY,DEF,0.0,0.0,0.0,42
+claude-haiku-5-5-medium,SYMMETRY,unexplained,0.8466,0.694,0.9805,42
+claude-opus-5-6-medium,COORD,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,COORD,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,COORD,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,DENSITY,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,DENSITY,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,DENSITY,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,EXPONENT,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,EXPONENT,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,EXPONENT,RULE-Z,0.0,0.0,0.0,42
+claude-opus-5-6-medium,EXPONENT,RULE-M,0.0,0.0,0.0,42
+claude-opus-5-6-medium,EXPONENT,CLASS,0.0,0.0,0.0,42
+claude-opus-5-6-medium,EXPONENT,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MAXWELL,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,MAXWELL,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MAXWELL,RULE,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MAXWELL,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MECHANISMS,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,MECHANISMS,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MECHANISMS,RULE,0.0,0.0,0.0,42
+claude-opus-5-6-medium,MECHANISMS,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,NETWORKS,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,NETWORKS,DEF,0.0,0.0,0.0,42
+claude-opus-5-6-medium,NETWORKS,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,NODES,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,NODES,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,NODES,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,REMOVAL,correct procedure,0.6415,0.3825,0.8684,42
+claude-opus-5-6-medium,REMOVAL,AFF,0.129,0.0,0.3826,42
+claude-opus-5-6-medium,REMOVAL,unexplained,0.2296,0.0406,0.4241,42
+claude-opus-5-6-medium,RIGID,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,RIGID,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,RIGID,RULE-Z,0.0,0.0,0.0,42
+claude-opus-5-6-medium,RIGID,RULE-M,0.0,0.0,0.0,42
+claude-opus-5-6-medium,RIGID,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,STIFFEST,correct procedure,0.8125,0.5158,1.0,42
+claude-opus-5-6-medium,STIFFEST,AFF,0.1875,0.0,0.4842,42
+claude-opus-5-6-medium,STIFFEST,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,STRUTS,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,STRUTS,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,STRUTS,unexplained,0.0,0.0,0.0,42
+claude-opus-5-6-medium,SYMMETRY,correct procedure,1.0,1.0,1.0,42
+claude-opus-5-6-medium,SYMMETRY,LIT,0.0,0.0,0.0,42
+claude-opus-5-6-medium,SYMMETRY,DEF,0.0,0.0,0.0,42
+claude-opus-5-6-medium,SYMMETRY,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,COORD,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,COORD,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,COORD,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,DENSITY,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,DENSITY,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,DENSITY,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,EXPONENT,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,EXPONENT,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,EXPONENT,RULE-Z,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,EXPONENT,RULE-M,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,EXPONENT,CLASS,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,EXPONENT,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,MAXWELL,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,MAXWELL,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,MAXWELL,RULE,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,MAXWELL,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,MECHANISMS,correct procedure,0.9286,0.7622,1.0,42
+claude-sonnet-5-6-medium,MECHANISMS,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,MECHANISMS,RULE,0.0714,0.0,0.2378,42
+claude-sonnet-5-6-medium,MECHANISMS,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,NETWORKS,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,NETWORKS,DEF,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,NETWORKS,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,NODES,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,NODES,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,NODES,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,REMOVAL,correct procedure,0.6574,0.4227,0.9037,42
+claude-sonnet-5-6-medium,REMOVAL,AFF,0.1542,0.0,0.3639,42
+claude-sonnet-5-6-medium,REMOVAL,unexplained,0.1885,0.0384,0.3457,42
+claude-sonnet-5-6-medium,RIGID,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,RIGID,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,RIGID,RULE-Z,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,RIGID,RULE-M,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,RIGID,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,STIFFEST,correct procedure,0.5676,0.3016,0.7981,42
+claude-sonnet-5-6-medium,STIFFEST,AFF,0.2673,0.0629,0.5376,42
+claude-sonnet-5-6-medium,STIFFEST,unexplained,0.1652,0.0314,0.3429,42
+claude-sonnet-5-6-medium,STRUTS,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,STRUTS,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,STRUTS,unexplained,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,SYMMETRY,correct procedure,1.0,1.0,1.0,42
+claude-sonnet-5-6-medium,SYMMETRY,LIT,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,SYMMETRY,DEF,0.0,0.0,0.0,42
+claude-sonnet-5-6-medium,SYMMETRY,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,COORD,correct procedure,1.0,1.0,1.0,42
+gpt-6-3-medium,COORD,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,COORD,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,DENSITY,correct procedure,0.9757,0.9235,1.0,42
+gpt-6-3-medium,DENSITY,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,DENSITY,unexplained,0.0243,0.0,0.0765,42
+gpt-6-3-medium,EXPONENT,correct procedure,0.9565,0.8602,1.0,42
+gpt-6-3-medium,EXPONENT,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,EXPONENT,RULE-Z,0.0435,0.0,0.1364,42
+gpt-6-3-medium,EXPONENT,RULE-M,0.0,0.0,0.0,42
+gpt-6-3-medium,EXPONENT,CLASS,0.0,0.0,0.0,42
+gpt-6-3-medium,EXPONENT,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,MAXWELL,correct procedure,0.9756,0.9168,1.0,42
+gpt-6-3-medium,MAXWELL,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,MAXWELL,RULE,0.0,0.0,0.0,42
+gpt-6-3-medium,MAXWELL,unexplained,0.0244,0.0,0.0832,42
+gpt-6-3-medium,MECHANISMS,correct procedure,0.4007,0.1801,0.644,42
+gpt-6-3-medium,MECHANISMS,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,MECHANISMS,RULE,0.5474,0.3003,0.7654,42
+gpt-6-3-medium,MECHANISMS,unexplained,0.0519,0.0,0.1618,42
+gpt-6-3-medium,NETWORKS,correct procedure,0.0,0.0,0.0,42
+gpt-6-3-medium,NETWORKS,DEF,1.0,1.0,1.0,42
+gpt-6-3-medium,NETWORKS,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,NODES,correct procedure,1.0,1.0,1.0,42
+gpt-6-3-medium,NODES,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,NODES,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,REMOVAL,correct procedure,0.305,0.0541,0.545,42
+gpt-6-3-medium,REMOVAL,AFF,0.3538,0.1222,0.6559,42
+gpt-6-3-medium,REMOVAL,unexplained,0.3412,0.1445,0.5753,42
+gpt-6-3-medium,RIGID,correct procedure,0.7236,0.4,1.0,42
+gpt-6-3-medium,RIGID,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,RIGID,RULE-Z,0.1298,0.0,0.4011,42
+gpt-6-3-medium,RIGID,RULE-M,0.1465,0.0,0.4434,42
+gpt-6-3-medium,RIGID,unexplained,0.0,0.0,0.0,42
+gpt-6-3-medium,STIFFEST,correct procedure,0.2829,0.0343,0.5073,42
+gpt-6-3-medium,STIFFEST,AFF,0.0775,0.0,0.2672,42
+gpt-6-3-medium,STIFFEST,unexplained,0.6396,0.3827,0.8439,42
+gpt-6-3-medium,STRUTS,correct procedure,0.9758,0.9237,1.0,42
+gpt-6-3-medium,STRUTS,LIT,0.0,0.0,0.0,42
+gpt-6-3-medium,STRUTS,unexplained,0.0242,0.0,0.0763,42
+gpt-6-3-medium,SYMMETRY,correct procedure,0.4051,0.257,0.5587,42
+gpt-6-3-medium,SYMMETRY,LIT,0.0196,0.0,0.1898,42
+gpt-6-3-medium,SYMMETRY,DEF,0.0,0.0,0.0569,42
+gpt-6-3-medium,SYMMETRY,unexplained,0.5753,0.3734,0.6949,42

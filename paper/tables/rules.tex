@@ -1,0 +1,20 @@
+% written by scripts/12_tables.py
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Rule & true pos. & false pos. & false neg. & true neg. & accuracy & precision & recall \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Rigid under every strain}} \\
+drawn cell, $b-3j+6\ge0$ & 139 & 2 & 655 & 6,060 & 90.4 & 98.6 & 17.5 \\
+periodic, $b-3j+3\ge0$ & 769 & 3,650 & 25 & 2,412 & 46.4 & 17.4 & 96.9 \\
+periodic, $b-3j+3\ge6$ & 573 & 245 & 221 & 5,817 & 93.2 & 70.0 & 72.2 \\
+mean connectivity $\ge6$ & 710 & 1,335 & 84 & 4,727 & 79.3 & 34.7 & 89.4 \\
+mean connectivity $\ge12$ & 28 & 0 & 766 & 6,062 & 88.8 & 100.0 & 3.5 \\
+\addlinespace
+\multicolumn{8}{@{}l}{\emph{Exponent $n=1$ along a cube axis}} \\
+drawn cell, $b-3j+6\ge0$ & 420 & 3 & 6,506 & 13,639 & 68.3 & 99.3 & 6.1 \\
+periodic, $b-3j+3\ge0$ & 5,850 & 7,407 & 1,076 & 6,235 & 58.8 & 44.1 & 84.5 \\
+periodic, $b-3j+3\ge6$ & 1,921 & 533 & 5,005 & 13,109 & 73.1 & 78.3 & 27.7 \\
+mean connectivity $\ge6$ & 3,821 & 2,314 & 3,105 & 11,328 & 73.7 & 62.3 & 55.2 \\
+mean connectivity $\ge12$ & 84 & 0 & 6,842 & 13,642 & 66.7 & 100.0 & 1.2 \\
+\bottomrule
+\end{tabular}

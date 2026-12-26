@@ -1,0 +1,13 @@
+{
+ "lattices": 6856,
+ "rigid": 794,
+ "rigid_share": 0.1158,
+ "exponent1_share": 0.3367,
+ "not_rigid_but_exponent1_on_some_axis": 0.3153,
+ "maxwell_gives_right_number_of_mechanisms": 0.5276,
+ "nonnegative_count": 4419,
+ "nonnegative_count_with_mechanisms": 2208,
+ "negative_count_but_rigid": 25,
+ "several_networks": 564,
+ "minimum_selfstress_of_rigid": 6
+}

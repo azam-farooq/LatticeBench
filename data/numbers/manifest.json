@@ -1,0 +1,100 @@
+{
+ "seed": 20261224,
+ "items": 15,
+ "questions": 45,
+ "largest_gap_of_the_two_codes": {
+  "MODULUS": 0.00916,
+  "POISSON": 0.00161,
+  "SHARE": 0.0293
+ },
+ "files": {
+  "closed/F_numbers_1.md": {
+   "sha256": "845edee86fb144cb5b7006f4e7c3332a0308a4f7739b4bdd3918a67757f52463",
+   "items": [
+    "L19-numbers",
+    "L15-numbers",
+    "L17-numbers",
+    "L26-numbers",
+    "L21-numbers"
+   ],
+   "codes": [
+    "V325",
+    "B429",
+    "F937",
+    "H511",
+    "H957"
+   ]
+  },
+  "closed/F_numbers_2.md": {
+   "sha256": "801009c3735264d486ea32a01eb3eab56c55e928a409bf36d98f36239e9e96ea",
+   "items": [
+    "L22-numbers",
+    "L27-numbers",
+    "L13-numbers",
+    "L23-numbers",
+    "L16-numbers"
+   ],
+   "codes": [
+    "W434",
+    "D891",
+    "B655",
+    "M836",
+    "W778"
+   ]
+  },
+  "closed/F_numbers_3.md": {
+   "sha256": "12c54fadb54a926373c4842e62188cf42187600762445fa0900f310a2a38d1cf",
+   "items": [
+    "L14-numbers",
+    "L18-numbers",
+    "L25-numbers",
+    "L20-numbers",
+    "L24-numbers"
+   ],
+   "codes": [
+    "B331",
+    "B692",
+    "C396",
+    "D539",
+    "Q756"
+   ]
+  },
+  "code/F_numbers_1.md": {
+   "sha256": "11f71ab66b709755f5611856124e210948e1c053f9291726b1f3a63bbb755865",
+   "items": [
+    "L20-numbers",
+    "L13-numbers",
+    "L16-numbers",
+    "L24-numbers",
+    "L19-numbers",
+    "L15-numbers",
+    "L21-numbers",
+    "L14-numbers",
+    "L23-numbers",
+    "L22-numbers",
+    "L18-numbers",
+    "L27-numbers",
+    "L17-numbers",
+    "L25-numbers",
+    "L26-numbers"
+   ],
+   "codes": [
+    "D539",
+    "B655",
+    "W778",
+    "Q756",
+    "V325",
+    "B429",
+    "H957",
+    "B331",
+    "M836",
+    "W434",
+    "B692",
+    "D891",
+    "F937",
+    "C396",
+    "H511"
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LatticeBench GPT test</title>
+<meta name="claude:search" content="A working page for putting the 15 LatticeBench question texts to GPT by hand. A person copies each text into its own new ChatGPT chat and pastes the answer back; the page checks that no lattice is missing and keeps every answer. It opens with a blue band and a drawn cube cell whose 15 nodes fill in as answers arrive. Also a checklist, data collection form or benchmark run sheet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12181d);--ink:light-dark(#1b252e,#e9eef2);--soft:light-dark(#4d5a66,#a9b6c1);--line:light-dark(#c4ced7,#36444f);--field:light-dark(#0072b2,#064a74);--blue:light-dark(#00629a,#7cc3ee);--pale:light-dark(#e6f1f8,#1b2a35);--warn:light-dark(#a84700,#ffa467);--btn:light-dark(#00629a,#0a6ba6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","Segoe UI",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1080px;margin-inline:auto;padding-inline:max(4vw,16px)}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--blue)}
+button{min-height:44px;padding:9px 16px;border:0;border-radius:4px;background:var(--btn);color:#fff;font:inherit;font-weight:600;line-height:1.3;cursor:pointer;text-align:start}
+button:hover{filter:brightness(1.12)}
+input,select,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px 12px}
+textarea{font-family:"IBM Plex Mono",Consolas,monospace;line-height:1.4;resize:vertical;display:block}
+:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--field);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:clamp(16px,4vw,56px);align-items:center;padding-block:clamp(22px,3vw,44px)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-bottom:16px}
+#count{font-size:24px;font-weight:600;margin-bottom:2px}
+#saved{margin:0;color:#e3f1fa}
+#cell{display:block;width:100%;height:auto;overflow:visible}
+#cell line{stroke:#fff;stroke-opacity:.42;stroke-width:2}
+#cell line.on{stroke-opacity:1;stroke-width:4}
+#cell circle{fill:var(--field);stroke:#fff;stroke-width:2}
+#cell text{fill:#fff;font-size:15px;font-weight:600;text-anchor:middle;dominant-baseline:central}
+#cell .on circle{fill:#fff}#cell .on text{fill:#00507e}
+#cell a:hover circle,#cell a:focus-visible circle{stroke-width:5}#cell a{outline:0}
+@media(max-width:560px){header .wrap{grid-template-columns:minmax(0,1fr)}#cell{max-width:290px;margin-inline:auto}}
+</style>
+<header><div class="wrap">
+<div>
+<h1>Ask GPT the LatticeBench questions</h1>
+<p>There are 15 question texts. Copy each one into a new ChatGPT chat of its own, and paste GPT's answer back here. The page checks that no lattice is missing.</p>
+<p id="count">0 of 15 answers are in</p>
+<p id="saved" role="status">Answers are saved as soon as you paste them.</p>
+</div>
+<svg id="cell" viewBox="0 0 376 344" role="group" aria-label="A cube cell with 15 numbered nodes, one for each question. A node fills in when its answer is complete."></svg>
+</div></header>
+
+<style>
+.how{padding-block:clamp(28px,4vw,52px) 8px}
+.how h2,.set h2,.end h2,.who h2{font-size:clamp(24px,3vw,31px);margin-bottom:14px}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:22px 32px}
+.how h3{font-size:18px;margin-bottom:6px}.how li p{margin:0}
+</style>
+<section class="how wrap">
+<h2>What to do for every question</h2>
+<ol>
+<li><h3>1. Open a temporary chat</h3><p>In ChatGPT, start a new chat and press Temporary, the symbol with a hat and glasses. If it asks, choose Unpersonalized. Use a new chat for each question: the same lattices return in other words, and GPT must not see its earlier answers.</p></li>
+<li><h3>2. Choose the model</h3><p>Take the newest GPT model with the level Medium, and keep it for all 15 questions. The Free and Go plans have no such choice. There, switch on Think each time.</p></li>
+<li><h3>3. Copy, paste, send</h3><p>Press the blue button of the question and paste the text into ChatGPT. If ChatGPT turns the text into an attachment, press “Show in text field”. Then send it.</p></li>
+<li><h3>4. Bring the answer back</h3><p>When GPT has finished, press the copy symbol under its answer and paste the answer into the box of the same question. Do this before you close the chat, because a temporary chat cannot be opened again.</p></li>
+</ol>
+</section>
+
+<style>
+.who{padding-block:28px 8px}
+.who form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:16px 24px;align-items:end}
+.who label{font-weight:600;display:block;margin-bottom:4px}
+</style>
+<section class="who wrap">
+<h2>Which GPT did you use?</h2>
+<form id="info">
+<div><label for="model">Name of the model, as ChatGPT shows it</label><input id="model" autocomplete="off" placeholder="For example: GPT-6.2"></div>
+<div><label for="level">Thinking level</label><select id="level"><option value="">Please choose</option><option>Medium</option><option>High</option><option>Extra High</option><option>Pro</option><option value="Think button (Free or Go plan)">Think (Free or Go plan)</option><option>Instant</option></select></div>
+<div><label for="note">Anything unusual (may stay empty)</label><input id="note" autocomplete="off"></div>
+</form>
+</section>
+
+<style>
+.set{padding-top:clamp(30px,4vw,52px)}.set>p{color:var(--soft)}
+article{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px 32px;border-top:1px solid var(--line);padding-block:20px;scroll-margin-top:12px}
+article h3{display:flex;gap:10px;align-items:center;font-size:18px;margin-bottom:12px}
+article h3 span{flex:none;width:32px;height:32px;border:2px solid var(--blue);border-radius:50%;display:grid;place-items:center;color:var(--blue);font-size:15px}
+article.ok h3 span{background:var(--blue);color:var(--bg)}
+article>div:first-child button{width:100%}
+article details{margin-top:10px}summary{cursor:pointer;color:var(--blue);min-height:32px}
+article details textarea{font-size:13px;margin-top:6px}
+article .back label{font-weight:600;display:block;margin-bottom:4px}
+article .state{margin:8px 0 0;min-height:1.55em;color:var(--soft)}
+article.ok .state{color:var(--blue);font-weight:600}
+article.bad .state{color:var(--warn);font-weight:600}
+article .more textarea[readonly]{margin-bottom:12px;font-size:13px}article .more{margin-top:10px;padding:14px;background:var(--pale);border-radius:4px}
+article .more button{margin-bottom:12px}article .back>button{margin-top:8px}
+article .tick{display:flex!important;gap:10px;align-items:center;font-weight:400!important;margin:6px 0 0!important;min-height:32px}
+article .tick input{width:20px;height:20px;flex:none;accent-color:var(--btn)}
+@media(max-width:620px){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap" id="list"></main>
+
+<style>
+.end{background:var(--pale);margin-top:clamp(32px,5vw,64px);padding-block:clamp(26px,4vw,48px)}
+.end p:last-child{margin:12px 0 0;color:var(--soft)}
+</style>
+<section class="end"><div class="wrap">
+<h2 id="endhead">When you have finished</h2>
+<p id="endtext">Press the button, paste the text into an empty file with the name answers.txt, and follow section 5 of README.md.</p>
+<button type="button" id="all">Copy all answers</button>
+<p id="allnote">The step is always the same, whether the page can save or not.</p>
+</div></section>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('data').textContent),Q=D.questions;
+Q.forEach((q,i)=>{q.n=i+1;q.id='q'+String(q.n).padStart(2,'0');q.codes=q.parts.map(p=>p[0]);q.what=q.brief==='solids'?'solids':'lattices'});
+const byId=Object.fromEntries(Q.map(q=>[q.id,q]));
+const KEY='latticebench-gpt',FIELDS=['model','level','note'];
+
+// ---------- the question texts
+const text=(q,only)=>D.intro+D.briefs[q.brief]+q.parts.filter(p=>!only||only.includes(p[0])).map(p=>p[1]).join('');
+
+// ---------- the page
+const SETS=[
+ [1,5,'Questions 1 to 5: the main result','These five matter most. With them alone, GPT can join the main table of the paper. If your plan limits the number of messages, start here and go on another day.'],
+ [6,8,'Questions 6 to 8: elastic numbers','GPT has to work out three elastic values for each lattice. This was the hardest part for the Claude models.'],
+ [9,11,'Questions 9 to 11: the same lattices as a list','They show whether GPT changes its answers when only the form of the description changes.'],
+ [12,14,'Questions 12 to 14: a false name and two repeats','Question 12 gives the lattices a wrong name. Questions 13 and 14 ask about ten lattices once more, to see how steady the answers are.'],
+ [15,15,'Question 15: curved solids','A small extra set of shapes without struts.']];
+const row=q=>`<article id="${q.id}"><div><h3><span>${q.n}</span>Question ${q.n}</h3>
+<button type="button" data-do="copy">Copy question ${q.n}</button>
+<details><summary>Look at the text</summary><textarea readonly rows="10" id="${q.id}-src" aria-label="Text of question ${q.n}"></textarea></details></div>
+<div class="back"><label for="${q.id}-text">GPT's answer to question ${q.n}</label>
+<textarea id="${q.id}-text" rows="4" spellcheck="false" placeholder="Paste GPT's whole answer here"></textarea>
+<p class="state" id="${q.id}-state" role="status"></p>
+<div class="more" id="${q.id}-more" hidden><button type="button" data-do="more"></button><textarea readonly rows="6" id="${q.id}-short" aria-label="Text of the second request" hidden></textarea>
+<label for="${q.id}-again">GPT's answer to this second request</label><textarea id="${q.id}-again" rows="3" spellcheck="false" placeholder="Paste the second answer here"></textarea></div>
+<button type="button" data-do="move" id="${q.id}-move" hidden></button>
+<label class="tick"><input type="checkbox" id="${q.id}-tools">ChatGPT ran code or searched the web in this chat</label></div></article>`;
+$('list').innerHTML=SETS.map(([a,b,h,p])=>`<section class="set"><h2>${h}</h2><p>${p}</p>${Q.slice(a-1,b).map(row).join('')}</section>`).join('');
+Q.forEach(q=>$(q.id+'-src').value=text(q));
+
+// the unit cell: 8 corners, 6 face centres and the centre of the body
+const C=[[0,0,0],[1,0,0],[1,1,0],[0,1,0],[0,0,1],[1,0,1],[1,1,1],[0,1,1],[.5,.5,0],[.5,.5,1],[0,.5,.5],[1,.5,.5],[.5,0,.5],[.5,1,.5],[.5,.5,.5]]
+ .map(([x,y,z])=>[22+230*(x+.44*z),22+230*(1.3-y-.3*z)]);
+const E=[[1,2],[2,3],[3,4],[4,1],[5,6],[6,7],[7,8],[8,5],[1,5],[2,6],[3,7],[4,8],[15,9],[15,10],[15,11],[15,12],[15,13],[15,14]];
+$('cell').innerHTML=E.map(([a,b])=>`<line data-e="${a}-${b}" x1="${C[a-1][0]}" y1="${C[a-1][1]}" x2="${C[b-1][0]}" y2="${C[b-1][1]}"/>`).join('')
+ +Q.map((q,i)=>`<a href="#${q.id}" id="n${q.n}"><circle cx="${C[i][0]}" cy="${C[i][1]}" r="17"/><text x="${C[i][0]}" y="${C[i][1]+.5}">${q.n}</text></a>`).join('');
+
+// ---------- what is in an answer
+const clean=s=>s.replace(/[\u201c\u201d\u201e\u201f]/g,'"').replace(/[\u00a0\u202f\u2009]/g,' ');
+const has=(s,c)=>new RegExp('"id"\\s*:\\s*"'+c+'"').test(s);
+function check(q){
+  const a=clean(S[q.id].text),b=clean(S[q.id].again);
+  if(!a.trim())return{k:''};
+  const missing=q.codes.filter(c=>!has(a,c)),still=missing.filter(c=>!has(b,c));
+  if(missing.length===q.codes.length){
+    const o=Q.find(p=>p!==q&&p.codes.some(c=>has(a,c)));
+    return o?{k:'other',o}:{k:'none'};
+  }
+  if(missing.length&&!b.trim())return{k:'part',missing};
+  return{k:'ok',missing,still};
+}
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+
+// ---------- state: one record per question and one for the model
+let S={info:{model:'',level:'',note:'',t:0}};Q.forEach(q=>S[q.id]={text:'',again:'',tools:false,t:0});
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const put=(el,v)=>{if(document.activeElement===el)return;if(el.type==='checkbox')el.checked=!!v;else if(el.value!==v)el.value=v};
+function fill(id){const d=S[id];if(id==='info')FIELDS.forEach(f=>put($(f),d[f]));else{put($(id+'-text'),d.text);put($(id+'-again'),d.again);put($(id+'-tools'),d.tools)}}
+function take(id,d){ // a stored record replaces the one on the page only if it is newer
+  if(!S[id]||!d||!(d.t>S[id].t))return;
+  if(id==='info')S.info={model:String(d.model||''),level:String(d.level||''),note:String(d.note||''),t:d.t};
+  else S[id]={text:String(d.text||''),again:String(d.again||''),tools:!!d.tools,t:d.t};
+  fill(id);paint(id);
+}
+function paint(id){
+  if(id==='info')return;
+  const q=byId[id],r=check(q),el=$(id),n=q.codes.length,st=$(id+'-state'),more=$(id+'-more'),move=$(id+'-move');
+  el.className=r.k==='ok'?'ok':r.k?'bad':'';
+  more.hidden=!(r.k==='part'||S[id].again.trim());move.hidden=r.k!=='other';
+  st.textContent=r.k===''?`Waiting for the answers to ${n} ${q.what}.`
+   :r.k==='none'?'There are no answer lines in this text. Please copy the whole answer of GPT. If GPT wrote only sentences, ask in the same chat: “Please give your answers as the JSON lines that the text asks for.”'
+   :r.k==='other'?`This is the answer to question ${r.o.n}.`+(S[r.o.id].text.trim()?' That box already holds an answer.':'')
+   :r.k==='part'?`${n-r.missing.length} of ${n} ${q.what} are there. ${list(r.missing)} ${r.missing.length>1?'are':'is'} missing. Copy the short text below, send it in another new temporary chat, and paste that answer into the second box.`
+   :r.still.length?`Complete. GPT left out ${list(r.still)} twice, and this counts as a result, too.`:`Complete: all ${n} ${q.what} are there.`;
+  if(r.k==='other'){move.hidden=!!S[r.o.id].text.trim();move.textContent=`Move it to question ${r.o.n}`}
+  if(r.k==='part')more.firstElementChild.textContent=`Copy the text for ${list(r.missing)}`;
+  const done=Q.map(p=>check(p).k==='ok'),c=done.filter(Boolean).length;
+  $('n'+q.n).setAttribute('class',done[q.n-1]?'on':'');
+  document.querySelectorAll('#cell line').forEach(l=>{const[a,b]=l.dataset.e.split('-');l.setAttribute('class',done[a-1]&&done[b-1]?'on':'')});
+  $('count').textContent=c===15?'All 15 answers are in':`${c} of 15 answers are in`;
+  $('endhead').textContent=c===15?'All 15 answers are in':'When you have finished';
+}
+
+// ---------- saving: in the browser and, where the page is hosted on claude.ai, in the store of the page
+let db=null,mode='wait',live=false,trouble=false,tries=0;const R={},busy={},due={};
+function note(){
+  const open=Object.keys(S).filter(id=>S[id].t>(R[id]||0)),any=Object.keys(S).some(id=>S[id].t);
+  $('saved').textContent=mode==='none'?'The answers are kept in this browser. At the end, press “Copy all answers”.'
+   :!any?'Answers are saved as soon as you paste them.'
+   :mode==='wait'?'Connecting. The answers are kept in this browser until then.'
+   :!open.length?'Everything is saved.':trouble?'The last change is not saved yet. The page tries again by itself.':'Saving…';
+  $('allnote').hidden=true;
+}
+async function push(id){
+  if(!live||busy[id])return;
+  busy[id]=true;const d={...S[id]};note();
+  try{await db.doc('run/'+id).set(d);R[id]=d.t;trouble=false;tries=0}
+  catch(e){
+    if(e&&e.code==='invalid_argument'){live=false;mode='none'}
+    else{trouble=true;setTimeout(()=>push(id),Math.min(60000,2000*2**Math.min(tries++,5)))}
+  }
+  busy[id]=false;if(live&&!trouble&&S[id].t>(R[id]||0))push(id);note();
+}
+function changed(id){S[id].t=Date.now();keep();paint(id);clearTimeout(due[id]);due[id]=setTimeout(()=>push(id),600);note()}
+async function connect(){
+  try{db=window.claude&&window.claude.use?await window.claude.use('db'):null}catch{db=null}
+  if(!db){mode='none';note();return}
+  db.collection('run').onSnapshot(s=>{
+    s.docs.forEach(x=>{const d=x.data();if(d&&S[x.id]){R[x.id]=Math.max(R[x.id]||0,x.metadata.hasPendingWrites?0:d.t||0);take(x.id,d)}});keep();
+    if(!s.metadata.fromCache){live=true;mode='live';Object.keys(S).forEach(id=>{if(S[id].t>(R[id]||0))push(id)})}
+    note();
+  },()=>{live=false;mode='none';note()});
+}
+
+// ---------- buttons and boxes
+async function copy(value,btn,after,box){
+  const old=btn.dataset.label||(btn.dataset.label=btn.textContent);let ok=false;
+  try{await navigator.clipboard.writeText(value);ok=true}
+  catch{box.value=value;box.hidden=false;const d=box.closest('details');if(d)d.open=true;box.focus();box.select();try{ok=document.execCommand('copy')}catch{}}
+  btn.textContent=ok?after:'Now press Ctrl and C (Mac: Cmd and C)';
+  clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.textContent=btn.dataset.label;delete btn.dataset.label},5000);
+}
+$('list').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const q=byId[b.closest('article').id],r=check(q);
+  if(b.dataset.do==='copy')copy(text(q),b,'Copied. Paste it into ChatGPT.',$(q.id+'-src'));
+  if(b.dataset.do==='more')copy(text(q,r.missing&&r.missing.length?r.missing:q.codes),b,'Copied. Paste it into ChatGPT.',$(q.id+'-short'));
+  if(b.dataset.do==='move'&&r.k==='other'){const o=r.o.id;S[o].text=S[q.id].text;S[q.id].text='';b.blur();fill(o);fill(q.id);changed(o);changed(q.id);$(o).scrollIntoView({block:'center'})}
+});
+$('list').addEventListener('input',e=>{
+  const m=e.target.id.match(/^(q\d\d)-(text|again|tools)$/);if(!m)return;
+  S[m[1]][m[2]]=m[2]==='tools'?e.target.checked:e.target.value;changed(m[1]);
+});
+$('info').addEventListener('input',e=>{S.info[e.target.id]=e.target.value;changed('info')});
+$('info').addEventListener('submit',e=>e.preventDefault());
+const everything=()=>['LatticeBench: answers of GPT','model: '+(S.info.model||'not given'),'level: '+(S.info.level||'not given'),'note: '+(S.info.note||'none'),
+  ...Q.filter(q=>S[q.id].text.trim()).map(q=>`\n=== ${q.id} ${q.file}${S[q.id].tools?' | a tool was used':''} | ${new Date(S[q.id].t).toISOString()}\n${S[q.id].text.trim()}${S[q.id].again.trim()?'\n--- second request\n'+S[q.id].again.trim():''}`)].join('\n');
+$('all').addEventListener('click',()=>{
+  let box=$('allbox');if(!box){box=document.createElement('textarea');box.id='allbox';box.rows=8;box.readOnly=true;box.hidden=true;box.setAttribute('aria-label','All answers');$('all').after(box);box.style.marginTop='12px'}
+  copy(everything(),$('all'),'Copied. Paste it into answers.txt.',box);
+});
+
+// ---------- start
+function start(d){
+  try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');Object.keys(o).forEach(id=>take(id,o[id]))}catch{}
+  if(d&&d.S)Object.keys(d.S).forEach(id=>take(id,d.S[id]));
+  Q.forEach(q=>paint(q.id));note();connect();
+}
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
+if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data);
+}
+</script>
+</body>
+</html>
